@@ -1,0 +1,155 @@
+model,famille,variante,texte,tokens
+qwen2.5:3b,montant,FR espace normale,"Total TTC : 1 481 467,35 €",17
+qwen2.5:3b,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",22
+qwen2.5:3b,montant,FR sans séparateur,"Total TTC : 1481467,35 €",15
+qwen2.5:3b,montant,EN,"Total incl. VAT: €1,481,467.35",18
+qwen2.5:3b,identifiant,SIRET groupé,SIRET : 812 345 678 00027,22
+qwen2.5:3b,identifiant,SIRET collé,SIRET : 81234567800027,19
+qwen2.5:3b,identifiant,TVA intracom,TVA : FR45812345678,15
+qwen2.5:3b,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,35
+qwen2.5:3b,date,FR numérique,Échéance : 01/01/2027,15
+qwen2.5:3b,date,FR lettres,Échéance : 1er janvier 2027,13
+qwen2.5:3b,date,EN lettres,"Due date: January 1, 2027",12
+qwen2.5:3b,date,ISO,Due date: 2027-01-01,14
+qwen2.5:3b,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",32
+qwen2.5:3b,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",24
+qwen2.5:3b,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",18
+qwen2.5:3b,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,20
+qwen2.5:3b,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+qwen2.5:3b,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,35
+qwen2.5:3b,accents,EN,The data protection officer specified the regulatory deadline.,9
+qwen2.5:3b,chiffres,2026,2026,4
+qwen2.5:3b,chiffres,123456789,123456789,9
+qwen2.5:3b,chiffres,3.14159265,3.14159265,10
+qwen3.5:4b,montant,FR espace normale,"Total TTC : 1 481 467,35 €",17
+qwen3.5:4b,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",22
+qwen3.5:4b,montant,FR sans séparateur,"Total TTC : 1481467,35 €",15
+qwen3.5:4b,montant,EN,"Total incl. VAT: €1,481,467.35",18
+qwen3.5:4b,identifiant,SIRET groupé,SIRET : 812 345 678 00027,22
+qwen3.5:4b,identifiant,SIRET collé,SIRET : 81234567800027,19
+qwen3.5:4b,identifiant,TVA intracom,TVA : FR45812345678,15
+qwen3.5:4b,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,35
+qwen3.5:4b,date,FR numérique,Échéance : 01/01/2027,15
+qwen3.5:4b,date,FR lettres,Échéance : 1er janvier 2027,13
+qwen3.5:4b,date,EN lettres,"Due date: January 1, 2027",12
+qwen3.5:4b,date,ISO,Due date: 2027-01-01,14
+qwen3.5:4b,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",28
+qwen3.5:4b,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",20
+qwen3.5:4b,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",18
+qwen3.5:4b,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+qwen3.5:4b,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+qwen3.5:4b,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,33
+qwen3.5:4b,accents,EN,The data protection officer specified the regulatory deadline.,9
+qwen3.5:4b,chiffres,2026,2026,4
+qwen3.5:4b,chiffres,123456789,123456789,9
+qwen3.5:4b,chiffres,3.14159265,3.14159265,10
+llama3.2:3b,montant,FR espace normale,"Total TTC : 1 481 467,35 €",12
+llama3.2:3b,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",14
+llama3.2:3b,montant,FR sans séparateur,"Total TTC : 1481467,35 €",10
+llama3.2:3b,montant,EN,"Total incl. VAT: €1,481,467.35",13
+llama3.2:3b,identifiant,SIRET groupé,SIRET : 812 345 678 00027,13
+llama3.2:3b,identifiant,SIRET collé,SIRET : 81234567800027,10
+llama3.2:3b,identifiant,TVA intracom,TVA : FR45812345678,8
+llama3.2:3b,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,22
+llama3.2:3b,date,FR numérique,Échéance : 01/01/2027,11
+llama3.2:3b,date,FR lettres,Échéance : 1er janvier 2027,11
+llama3.2:3b,date,EN lettres,"Due date: January 1, 2027",10
+llama3.2:3b,date,ISO,Due date: 2027-01-01,10
+llama3.2:3b,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",29
+llama3.2:3b,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",24
+llama3.2:3b,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",18
+llama3.2:3b,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,21
+llama3.2:3b,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+llama3.2:3b,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,35
+llama3.2:3b,accents,EN,The data protection officer specified the regulatory deadline.,9
+llama3.2:3b,chiffres,2026,2026,2
+llama3.2:3b,chiffres,123456789,123456789,3
+llama3.2:3b,chiffres,3.14159265,3.14159265,5
+ministral-3:3b,montant,FR espace normale,"Total TTC : 1 481 467,35 €",18
+ministral-3:3b,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",20
+ministral-3:3b,montant,FR sans séparateur,"Total TTC : 1481467,35 €",16
+ministral-3:3b,montant,EN,"Total incl. VAT: €1,481,467.35",18
+ministral-3:3b,identifiant,SIRET groupé,SIRET : 812 345 678 00027,21
+ministral-3:3b,identifiant,SIRET collé,SIRET : 81234567800027,18
+ministral-3:3b,identifiant,TVA intracom,TVA : FR45812345678,15
+ministral-3:3b,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,35
+ministral-3:3b,date,FR numérique,Échéance : 01/01/2027,15
+ministral-3:3b,date,FR lettres,Échéance : 1er janvier 2027,13
+ministral-3:3b,date,EN lettres,"Due date: January 1, 2027",12
+ministral-3:3b,date,ISO,Due date: 2027-01-01,14
+ministral-3:3b,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",27
+ministral-3:3b,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",22
+ministral-3:3b,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",18
+ministral-3:3b,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,18
+ministral-3:3b,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+ministral-3:3b,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,36
+ministral-3:3b,accents,EN,The data protection officer specified the regulatory deadline.,9
+ministral-3:3b,chiffres,2026,2026,4
+ministral-3:3b,chiffres,123456789,123456789,9
+ministral-3:3b,chiffres,3.14159265,3.14159265,10
+phi4-mini:latest,montant,FR espace normale,"Total TTC : 1 481 467,35 €",12
+phi4-mini:latest,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",14
+phi4-mini:latest,montant,FR sans séparateur,"Total TTC : 1481467,35 €",10
+phi4-mini:latest,montant,EN,"Total incl. VAT: €1,481,467.35",13
+phi4-mini:latest,identifiant,SIRET groupé,SIRET : 812 345 678 00027,13
+phi4-mini:latest,identifiant,SIRET collé,SIRET : 81234567800027,10
+phi4-mini:latest,identifiant,TVA intracom,TVA : FR45812345678,8
+phi4-mini:latest,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,22
+phi4-mini:latest,date,FR numérique,Échéance : 01/01/2027,11
+phi4-mini:latest,date,FR lettres,Échéance : 1er janvier 2027,11
+phi4-mini:latest,date,EN lettres,"Due date: January 1, 2027",10
+phi4-mini:latest,date,ISO,Due date: 2027-01-01,10
+phi4-mini:latest,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",23
+phi4-mini:latest,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",18
+phi4-mini:latest,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",18
+phi4-mini:latest,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+phi4-mini:latest,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+phi4-mini:latest,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,34
+phi4-mini:latest,accents,EN,The data protection officer specified the regulatory deadline.,9
+phi4-mini:latest,chiffres,2026,2026,2
+phi4-mini:latest,chiffres,123456789,123456789,3
+phi4-mini:latest,chiffres,3.14159265,3.14159265,5
+tinyllama:latest,montant,FR espace normale,"Total TTC : 1 481 467,35 €",18
+tinyllama:latest,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",20
+tinyllama:latest,montant,FR sans séparateur,"Total TTC : 1481467,35 €",16
+tinyllama:latest,montant,EN,"Total incl. VAT: €1,481,467.35",19
+tinyllama:latest,identifiant,SIRET groupé,SIRET : 812 345 678 00027,22
+tinyllama:latest,identifiant,SIRET collé,SIRET : 81234567800027,19
+tinyllama:latest,identifiant,TVA intracom,TVA : FR45812345678,15
+tinyllama:latest,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,35
+tinyllama:latest,date,FR numérique,Échéance : 01/01/2027,15
+tinyllama:latest,date,FR lettres,Échéance : 1er janvier 2027,13
+tinyllama:latest,date,EN lettres,"Due date: January 1, 2027",12
+tinyllama:latest,date,ISO,Due date: 2027-01-01,14
+tinyllama:latest,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",32
+tinyllama:latest,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",27
+tinyllama:latest,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",19
+tinyllama:latest,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,21
+tinyllama:latest,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,21
+tinyllama:latest,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,38
+tinyllama:latest,accents,EN,The data protection officer specified the regulatory deadline.,11
+tinyllama:latest,chiffres,2026,2026,5
+tinyllama:latest,chiffres,123456789,123456789,10
+tinyllama:latest,chiffres,3.14159265,3.14159265,11
+mistral:7b,montant,FR espace normale,"Total TTC : 1 481 467,35 €",18
+mistral:7b,montant,FR espaces insécables (Word),"Total TTC : 1 481 467,35 €",26
+mistral:7b,montant,FR sans séparateur,"Total TTC : 1481467,35 €",16
+mistral:7b,montant,EN,"Total incl. VAT: €1,481,467.35",19
+mistral:7b,identifiant,SIRET groupé,SIRET : 812 345 678 00027,21
+mistral:7b,identifiant,SIRET collé,SIRET : 81234567800027,18
+mistral:7b,identifiant,TVA intracom,TVA : FR45812345678,15
+mistral:7b,identifiant,IBAN,IBAN : FR76 3000 6000 0112 3456 7890 189,36
+mistral:7b,date,FR numérique,Échéance : 01/01/2027,15
+mistral:7b,date,FR lettres,Échéance : 1er janvier 2027,13
+mistral:7b,date,EN lettres,"Due date: January 1, 2027",12
+mistral:7b,date,ISO,Due date: 2027-01-01,14
+mistral:7b,ponctuation,FR typographique (Word),"Attention ! L’offre est-elle valable ? « Oui », répond-il ; c’est confirmé.",39
+mistral:7b,ponctuation,FR clavier,"Attention ! L'offre est-elle valable ? ""Oui"", répond-il ; c'est confirmé.",28
+mistral:7b,ponctuation,EN,"Watch out! Is the offer valid? ""Yes,"" he replies; it is confirmed.",19
+mistral:7b,accents,avec accents,Le délégué à la protection des données a précisé l'échéance réglementaire.,23
+mistral:7b,accents,sans accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,20
+mistral:7b,accents,majuscules accentuées,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,37
+mistral:7b,accents,EN,The data protection officer specified the regulatory deadline.,9
+mistral:7b,chiffres,2026,2026,5
+mistral:7b,chiffres,123456789,123456789,10
+mistral:7b,chiffres,3.14159265,3.14159265,11

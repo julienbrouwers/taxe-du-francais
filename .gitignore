@@ -1,0 +1,9 @@
+# your API keys
+.env
+
+# your own measurements
+my_results/
+
+# python
+__pycache__/
+*.pyc

@@ -1,0 +1,477 @@
+model,doc,unit,type,words_fr,words_en,chars_fr,chars_en,tok_fr,tok_en,sec_fr,sec_en,overhead
+qwen2.5:3b,RGPD,rct_27,considérant,34,29,230,178,52,34,0.503,0.417,0
+qwen2.5:3b,RGPD,rct_31,considérant,168,138,1191,923,267,153,1.261,0.847,0
+qwen2.5:3b,RGPD,rct_58,considérant,151,144,988,912,226,165,0.973,0.903,0
+qwen2.5:3b,RGPD,rct_82,considérant,66,55,442,378,104,65,0.672,0.517,0
+qwen2.5:3b,RGPD,rct_108,considérant,280,233,1939,1596,436,262,1.632,1.017,0
+qwen2.5:3b,RGPD,rct_129,considérant,379,343,2586,2260,649,397,2.291,1.582,0
+qwen2.5:3b,RGPD,rct_132,considérant,46,37,336,282,80,49,0.66,0.482,0
+qwen2.5:3b,RGPD,rct_143,considérant,588,495,3764,3068,929,591,3.045,2.086,0
+qwen2.5:3b,RGPD,rct_147,considérant,77,59,512,387,151,80,0.924,0.648,0
+qwen2.5:3b,RGPD,rct_154,considérant,319,289,2073,1730,485,315,1.69,1.304,0
+qwen2.5:3b,RGPD,rct_160,considérant,52,42,358,289,87,52,0.625,0.441,0
+qwen2.5:3b,RGPD,rct_166,considérant,166,138,1100,914,274,162,1.258,0.917,0
+qwen2.5:3b,RGPD,art_1,article,103,92,650,579,144,104,0.859,0.672,0
+qwen2.5:3b,RGPD,art_12,article,665,595,4232,3660,1035,720,3.705,2.372,0
+qwen2.5:3b,RGPD,art_16,article,62,60,430,385,101,68,0.626,0.475,0
+qwen2.5:3b,RGPD,art_32,article,338,292,2182,1836,550,346,1.778,1.33,0
+qwen2.5:3b,RGPD,art_38,article,302,236,1882,1438,453,266,1.596,1.26,0
+qwen2.5:3b,RGPD,art_58,article,820,735,5338,4566,1375,948,4.245,3.047,0
+qwen2.5:3b,RGPD,art_64,article,630,619,3853,3694,1057,776,3.3,2.689,0
+qwen2.5:3b,RGPD,art_73,article,37,43,211,221,62,51,0.488,0.445,0
+qwen2.5:3b,RGPD,art_78,article,194,174,1234,1101,318,210,1.266,0.959,0
+qwen2.5:3b,RGPD,art_81,article,171,147,1117,901,275,165,1.263,0.919,0
+qwen2.5:3b,RGPD,art_96,article,67,54,431,361,100,67,0.627,0.495,0
+qwen2.5:3b,RGPD,art_99,article,78,77,472,460,135,111,0.85,0.657,0
+qwen2.5:3b,AI Act,rct_3,considérant,338,295,2194,1830,552,338,1.853,1.289,0
+qwen2.5:3b,AI Act,rct_26,considérant,95,83,611,518,161,95,0.917,0.591,0
+qwen2.5:3b,AI Act,rct_54,considérant,307,249,2044,1621,516,301,1.672,1.232,0
+qwen2.5:3b,AI Act,rct_65,considérant,445,369,3016,2467,767,408,2.405,1.581,0
+qwen2.5:3b,AI Act,rct_81,considérant,212,169,1334,1143,303,190,1.246,0.982,0
+qwen2.5:3b,AI Act,rct_90,considérant,88,68,595,482,142,79,0.933,0.648,0
+qwen2.5:3b,AI Act,rct_92,considérant,158,134,1027,885,256,159,0.922,0.893,0
+qwen2.5:3b,AI Act,rct_102,considérant,170,146,1157,960,277,171,1.251,0.945,0
+qwen2.5:3b,AI Act,rct_116,considérant,194,159,1289,1045,323,183,1.281,0.888,0
+qwen2.5:3b,AI Act,rct_126,considérant,110,92,735,622,200,116,0.939,0.673,0
+qwen2.5:3b,AI Act,rct_174,considérant,261,222,1607,1418,426,262,1.633,0.936,0
+qwen2.5:3b,AI Act,rct_176,considérant,145,139,937,846,251,163,0.936,0.911,0
+qwen2.5:3b,AI Act,art_12,article,206,202,1359,1193,365,268,1.301,1.243,0
+qwen2.5:3b,AI Act,art_14,article,557,513,3554,3150,896,616,2.718,2.058,0
+qwen2.5:3b,AI Act,art_42,article,137,129,890,825,254,158,0.882,0.904,0
+qwen2.5:3b,AI Act,art_48,article,239,232,1516,1408,437,293,1.605,1.245,0
+qwen2.5:3b,AI Act,art_53,article,608,545,3912,3532,1038,679,3.272,2.287,0
+qwen2.5:3b,AI Act,art_72,article,414,360,2721,2374,679,431,2.326,1.702,0
+qwen2.5:3b,AI Act,art_76,article,325,308,2026,1919,539,375,1.824,1.301,0
+qwen2.5:3b,AI Act,art_79,article,833,851,5390,5309,1471,1030,4.599,3.095,0
+qwen2.5:3b,AI Act,art_89,article,170,149,1041,982,267,179,1.302,0.966,0
+qwen2.5:3b,AI Act,art_100,article,581,545,3756,3492,955,660,3.085,2.261,0
+qwen2.5:3b,AI Act,art_103,article,78,75,479,478,174,121,0.923,0.679,0
+qwen2.5:3b,AI Act,art_111,article,296,279,1743,1611,515,356,1.651,1.271,0
+qwen2.5:3b,Métier,email_1,email,55,53,332,292,90,61,0.689,0.486,0
+qwen2.5:3b,Métier,email_2,email,53,44,369,279,104,61,0.648,0.486,0
+qwen2.5:3b,Métier,email_3,email,48,48,283,269,81,60,0.594,0.444,0
+qwen2.5:3b,Métier,email_4,email,47,45,306,231,71,51,0.617,0.472,0
+qwen2.5:3b,Métier,facture_1,facture,122,93,668,600,305,251,1.324,0.897,0
+qwen2.5:3b,Métier,facture_2,facture,72,56,360,352,156,142,0.898,0.934,0
+qwen2.5:3b,Métier,facture_3,facture,49,35,261,231,127,109,0.685,0.713,0
+qwen2.5:3b,Métier,facture_4,facture,45,29,237,225,120,101,0.716,0.712,0
+qwen2.5:3b,Métier,compte_rendu_1,compte_rendu,77,67,481,442,120,87,0.712,0.698,0
+qwen2.5:3b,Métier,compte_rendu_2,compte_rendu,70,55,461,368,125,71,0.641,0.675,0
+qwen2.5:3b,Métier,compte_rendu_3,compte_rendu,59,52,425,378,106,67,0.642,0.681,0
+qwen2.5:3b,Métier,compte_rendu_4,compte_rendu,67,53,436,355,116,73,0.73,0.702,0
+qwen2.5:3b,Métier,oral_1,oral,52,54,308,279,94,72,0.636,0.694,0
+qwen2.5:3b,Métier,oral_2,oral,53,51,299,280,85,66,0.695,0.615,0
+qwen2.5:3b,Métier,oral_3,oral,50,38,247,216,68,53,0.685,0.417,0
+qwen2.5:3b,Métier,oral_4,oral,52,43,295,270,85,52,0.695,0.397,0
+qwen2.5:3b,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,110,79,0.71,0.694,0
+qwen2.5:3b,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,91,61,0.625,0.49,0
+qwen2.5:3b,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,84,55,0.594,0.483,0
+qwen2.5:3b,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,73,57,0.621,0.5,0
+qwen3.5:4b,RGPD,rct_27,considérant,34,29,230,178,45,34,3.871,2.174,0
+qwen3.5:4b,RGPD,rct_31,considérant,168,138,1191,923,218,153,11.421,7.142,0
+qwen3.5:4b,RGPD,rct_58,considérant,151,144,988,912,201,165,1.451,1.496,0
+qwen3.5:4b,RGPD,rct_82,considérant,66,55,442,378,91,65,1.148,0.856,0
+qwen3.5:4b,RGPD,rct_108,considérant,280,233,1939,1596,378,262,1.941,1.858,0
+qwen3.5:4b,RGPD,rct_129,considérant,379,343,2586,2260,531,396,2.885,2.292,0
+qwen3.5:4b,RGPD,rct_132,considérant,46,37,336,282,69,49,1.08,0.832,0
+qwen3.5:4b,RGPD,rct_143,considérant,588,495,3764,3068,796,591,4.011,3.216,0
+qwen3.5:4b,RGPD,rct_147,considérant,77,59,512,387,112,80,1.124,1.145,0
+qwen3.5:4b,RGPD,rct_154,considérant,319,289,2073,1730,418,315,2.344,1.892,0
+qwen3.5:4b,RGPD,rct_160,considérant,52,42,358,289,71,52,1.098,1.025,0
+qwen3.5:4b,RGPD,rct_166,considérant,166,138,1100,914,226,162,1.579,1.501,0
+qwen3.5:4b,RGPD,art_1,article,103,92,650,579,124,104,1.13,1.13,0
+qwen3.5:4b,RGPD,art_12,article,665,595,4232,3660,930,720,4.444,3.582,0
+qwen3.5:4b,RGPD,art_16,article,62,60,430,385,85,68,1.196,0.848,0
+qwen3.5:4b,RGPD,art_32,article,338,292,2182,1836,470,346,2.47,1.898,0
+qwen3.5:4b,RGPD,art_38,article,302,236,1882,1438,424,266,2.388,1.862,0
+qwen3.5:4b,RGPD,art_58,article,820,735,5338,4566,1197,948,6.001,4.705,0
+qwen3.5:4b,RGPD,art_64,article,630,619,3853,3694,926,776,4.837,3.968,0
+qwen3.5:4b,RGPD,art_73,article,37,43,211,221,53,51,0.787,0.846,0
+qwen3.5:4b,RGPD,art_78,article,194,174,1234,1101,294,210,1.93,1.811,0
+qwen3.5:4b,RGPD,art_81,article,171,147,1117,901,240,165,1.861,1.738,0
+qwen3.5:4b,RGPD,art_96,article,67,54,431,361,89,67,1.126,0.863,0
+qwen3.5:4b,RGPD,art_99,article,78,77,472,460,117,111,1.127,1.079,0
+qwen3.5:4b,AI Act,rct_3,considérant,338,295,2194,1830,474,338,2.368,2.004,0
+qwen3.5:4b,AI Act,rct_26,considérant,95,83,611,518,136,95,1.829,2.108,0
+qwen3.5:4b,AI Act,rct_54,considérant,307,249,2044,1621,438,301,3.203,2.004,0
+qwen3.5:4b,AI Act,rct_65,considérant,445,369,3016,2467,625,408,4.483,3.073,0
+qwen3.5:4b,AI Act,rct_81,considérant,212,169,1334,1143,260,190,1.614,1.464,0
+qwen3.5:4b,AI Act,rct_90,considérant,88,68,595,482,115,79,1.639,2.088,0
+qwen3.5:4b,AI Act,rct_92,considérant,158,134,1027,885,223,159,2.035,2.065,0
+qwen3.5:4b,AI Act,rct_102,considérant,170,146,1157,960,237,171,1.549,1.526,0
+qwen3.5:4b,AI Act,rct_116,considérant,194,159,1289,1045,267,183,2.483,1.833,0
+qwen3.5:4b,AI Act,rct_126,considérant,110,92,735,622,166,116,1.527,1.258,0
+qwen3.5:4b,AI Act,rct_174,considérant,261,222,1607,1418,357,262,2.656,2.271,0
+qwen3.5:4b,AI Act,rct_176,considérant,145,139,937,846,214,163,2.086,1.815,0
+qwen3.5:4b,AI Act,art_12,article,206,202,1359,1193,321,268,2.155,2.03,0
+qwen3.5:4b,AI Act,art_14,article,557,513,3554,3150,777,616,5.935,4.726,0
+qwen3.5:4b,AI Act,art_42,article,137,129,890,825,205,158,1.464,1.783,0
+qwen3.5:4b,AI Act,art_48,article,239,232,1516,1408,372,293,2.259,2.004,0
+qwen3.5:4b,AI Act,art_53,article,608,545,3912,3532,906,678,4.453,3.539,0
+qwen3.5:4b,AI Act,art_72,article,414,360,2721,2374,585,431,4.134,2.668,0
+qwen3.5:4b,AI Act,art_76,article,325,308,2026,1919,467,375,2.905,2.366,0
+qwen3.5:4b,AI Act,art_79,article,833,851,5390,5309,1278,1030,7.292,8.422,0
+qwen3.5:4b,AI Act,art_89,article,170,149,1041,982,223,179,1.609,1.99,0
+qwen3.5:4b,AI Act,art_100,article,581,545,3756,3492,859,660,4.86,3.494,0
+qwen3.5:4b,AI Act,art_103,article,78,75,479,478,150,121,1.466,1.761,0
+qwen3.5:4b,AI Act,art_111,article,296,279,1743,1611,439,356,4.626,3.195,0
+qwen3.5:4b,Métier,email_1,email,55,53,332,292,76,61,2.999,2.248,0
+qwen3.5:4b,Métier,email_2,email,53,44,369,279,93,61,3.0,0.965,0
+qwen3.5:4b,Métier,email_3,email,48,48,283,269,72,60,1.911,0.869,0
+qwen3.5:4b,Métier,email_4,email,47,45,306,231,64,51,0.876,0.888,0
+qwen3.5:4b,Métier,facture_1,facture,122,93,668,600,286,248,2.043,1.689,0
+qwen3.5:4b,Métier,facture_2,facture,72,56,360,352,145,142,1.811,1.824,0
+qwen3.5:4b,Métier,facture_3,facture,49,35,261,231,118,108,1.56,1.34,0
+qwen3.5:4b,Métier,facture_4,facture,45,29,237,225,109,101,1.21,1.187,0
+qwen3.5:4b,Métier,compte_rendu_1,compte_rendu,77,67,481,442,106,87,1.135,1.358,0
+qwen3.5:4b,Métier,compte_rendu_2,compte_rendu,70,55,461,368,105,71,2.849,2.503,0
+qwen3.5:4b,Métier,compte_rendu_3,compte_rendu,59,52,425,378,89,67,2.636,0.809,0
+qwen3.5:4b,Métier,compte_rendu_4,compte_rendu,67,53,436,355,104,73,1.254,2.185,0
+qwen3.5:4b,Métier,oral_1,oral,52,54,308,279,85,72,3.042,2.49,0
+qwen3.5:4b,Métier,oral_2,oral,53,51,299,280,80,66,2.403,1.648,0
+qwen3.5:4b,Métier,oral_3,oral,50,38,247,216,63,53,1.442,0.919,0
+qwen3.5:4b,Métier,oral_4,oral,52,43,295,270,75,52,2.068,0.794,0
+qwen3.5:4b,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,95,79,1.167,1.118,0
+qwen3.5:4b,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,75,61,1.238,0.881,0
+qwen3.5:4b,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,72,55,1.177,0.894,0
+qwen3.5:4b,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,69,57,2.43,1.717,0
+llama3.2:3b,RGPD,rct_27,considérant,34,29,230,178,53,33,2.145,1.623,1
+llama3.2:3b,RGPD,rct_31,considérant,168,138,1191,923,273,152,10.969,7.083,1
+llama3.2:3b,RGPD,rct_58,considérant,151,144,988,912,227,164,6.675,0.836,1
+llama3.2:3b,RGPD,rct_82,considérant,66,55,442,378,106,64,0.644,0.393,1
+llama3.2:3b,RGPD,rct_108,considérant,280,233,1939,1596,439,260,1.497,0.872,1
+llama3.2:3b,RGPD,rct_129,considérant,379,343,2586,2260,659,395,2.251,1.59,1
+llama3.2:3b,RGPD,rct_132,considérant,46,37,336,282,80,47,0.63,0.387,1
+llama3.2:3b,RGPD,rct_143,considérant,588,495,3764,3068,948,575,2.965,1.847,1
+llama3.2:3b,RGPD,rct_147,considérant,77,59,512,387,145,73,0.867,0.64,1
+llama3.2:3b,RGPD,rct_154,considérant,319,289,2073,1730,491,309,1.554,1.214,1
+llama3.2:3b,RGPD,rct_160,considérant,52,42,358,289,87,50,0.611,0.41,1
+llama3.2:3b,RGPD,rct_166,considérant,166,138,1100,914,273,158,1.198,0.893,1
+llama3.2:3b,RGPD,art_1,article,103,92,650,579,148,104,0.819,0.626,1
+llama3.2:3b,RGPD,art_12,article,665,595,4232,3660,1025,696,2.989,2.315,1
+llama3.2:3b,RGPD,art_16,article,62,60,430,385,102,67,0.55,0.426,1
+llama3.2:3b,RGPD,art_32,article,338,292,2182,1836,554,343,1.805,1.223,1
+llama3.2:3b,RGPD,art_38,article,302,236,1882,1438,465,264,1.574,1.254,1
+llama3.2:3b,RGPD,art_58,article,820,735,5338,4566,1373,928,4.117,3.016,1
+llama3.2:3b,RGPD,art_64,article,630,619,3853,3694,1069,764,3.247,2.34,1
+llama3.2:3b,RGPD,art_73,article,37,43,211,221,61,50,0.414,0.418,1
+llama3.2:3b,RGPD,art_78,article,194,174,1234,1101,329,206,1.262,0.865,1
+llama3.2:3b,RGPD,art_81,article,171,147,1117,901,274,164,1.262,0.828,1
+llama3.2:3b,RGPD,art_96,article,67,54,431,361,97,63,0.615,0.391,1
+llama3.2:3b,RGPD,art_99,article,78,77,472,460,131,104,0.682,0.585,1
+llama3.2:3b,AI Act,rct_3,considérant,338,295,2194,1830,558,334,1.845,1.237,1
+llama3.2:3b,AI Act,rct_26,considérant,95,83,611,518,162,94,0.878,0.595,1
+llama3.2:3b,AI Act,rct_54,considérant,307,249,2044,1621,528,296,1.776,1.249,1
+llama3.2:3b,AI Act,rct_65,considérant,445,369,3016,2467,769,407,2.282,1.547,1
+llama3.2:3b,AI Act,rct_81,considérant,212,169,1334,1143,307,189,1.251,0.917,1
+llama3.2:3b,AI Act,rct_90,considérant,88,68,595,482,142,78,0.803,0.636,1
+llama3.2:3b,AI Act,rct_92,considérant,158,134,1027,885,253,154,0.886,0.9,1
+llama3.2:3b,AI Act,rct_102,considérant,170,146,1157,960,276,169,1.278,0.826,1
+llama3.2:3b,AI Act,rct_116,considérant,194,159,1289,1045,318,181,1.262,0.937,1
+llama3.2:3b,AI Act,rct_126,considérant,110,92,735,622,196,109,0.923,0.626,1
+llama3.2:3b,AI Act,rct_174,considérant,261,222,1607,1418,423,254,1.564,0.901,1
+llama3.2:3b,AI Act,rct_176,considérant,145,139,937,846,253,161,0.916,0.888,1
+llama3.2:3b,AI Act,art_12,article,206,202,1359,1193,368,263,1.213,1.246,1
+llama3.2:3b,AI Act,art_14,article,557,513,3554,3150,910,615,2.934,1.969,1
+llama3.2:3b,AI Act,art_42,article,137,129,890,825,249,151,0.864,0.891,1
+llama3.2:3b,AI Act,art_48,article,239,232,1516,1408,434,286,1.591,1.243,1
+llama3.2:3b,AI Act,art_53,article,608,545,3912,3532,1039,670,3.242,2.246,1
+llama3.2:3b,AI Act,art_72,article,414,360,2721,2374,679,427,2.295,1.576,1
+llama3.2:3b,AI Act,art_76,article,325,308,2026,1919,537,368,1.741,1.307,1
+llama3.2:3b,AI Act,art_79,article,833,851,5390,5309,1462,1006,4.603,2.973,1
+llama3.2:3b,AI Act,art_89,article,170,149,1041,982,268,178,1.316,0.92,1
+llama3.2:3b,AI Act,art_100,article,581,545,3756,3492,963,650,3.012,2.212,1
+llama3.2:3b,AI Act,art_103,article,78,75,479,478,160,106,0.921,0.646,1
+llama3.2:3b,AI Act,art_111,article,296,279,1743,1611,502,337,1.546,1.205,1
+llama3.2:3b,Métier,email_1,email,55,53,332,292,90,61,0.635,0.407,1
+llama3.2:3b,Métier,email_2,email,53,44,369,279,102,56,0.658,0.437,1
+llama3.2:3b,Métier,email_3,email,48,48,283,269,80,60,0.564,0.437,1
+llama3.2:3b,Métier,email_4,email,47,45,306,231,72,51,0.621,0.371,1
+llama3.2:3b,Métier,facture_1,facture,122,93,668,600,253,199,0.989,0.901,1
+llama3.2:3b,Métier,facture_2,facture,72,56,360,352,131,117,0.905,0.639,1
+llama3.2:3b,Métier,facture_3,facture,49,35,261,231,104,85,0.575,0.654,1
+llama3.2:3b,Métier,facture_4,facture,45,29,237,225,100,79,0.593,0.654,1
+llama3.2:3b,Métier,compte_rendu_1,compte_rendu,77,67,481,442,124,86,0.634,0.554,1
+llama3.2:3b,Métier,compte_rendu_2,compte_rendu,70,55,461,368,126,70,0.565,0.661,1
+llama3.2:3b,Métier,compte_rendu_3,compte_rendu,59,52,425,378,107,67,0.618,0.666,1
+llama3.2:3b,Métier,compte_rendu_4,compte_rendu,67,53,436,355,112,70,0.591,0.547,1
+llama3.2:3b,Métier,oral_1,oral,52,54,308,279,95,72,0.672,0.594,1
+llama3.2:3b,Métier,oral_2,oral,53,51,299,280,86,66,0.557,0.672,1
+llama3.2:3b,Métier,oral_3,oral,50,38,247,216,68,53,0.6,0.464,1
+llama3.2:3b,Métier,oral_4,oral,52,43,295,270,85,52,0.59,0.487,1
+llama3.2:3b,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,111,79,0.602,0.655,1
+llama3.2:3b,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,94,61,0.619,0.461,1
+llama3.2:3b,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,86,55,0.602,0.46,1
+llama3.2:3b,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,76,57,0.621,1.0,1
+ministral-3:3b,RGPD,rct_27,considérant,34,29,230,178,46,34,2.62,1.311,1
+ministral-3:3b,RGPD,rct_31,considérant,168,138,1191,923,219,153,8.477,5.7,1
+ministral-3:3b,RGPD,rct_58,considérant,151,144,988,912,196,165,1.051,1.09,1
+ministral-3:3b,RGPD,rct_82,considérant,66,55,442,378,89,65,0.831,0.519,1
+ministral-3:3b,RGPD,rct_108,considérant,280,233,1939,1596,370,266,1.486,1.472,1
+ministral-3:3b,RGPD,rct_129,considérant,379,343,2586,2260,529,399,2.025,1.797,1
+ministral-3:3b,RGPD,rct_132,considérant,46,37,336,282,68,50,0.841,0.506,1
+ministral-3:3b,RGPD,rct_143,considérant,588,495,3764,3068,782,585,3.149,2.42,1
+ministral-3:3b,RGPD,rct_147,considérant,77,59,512,387,116,80,0.754,0.749,1
+ministral-3:3b,RGPD,rct_154,considérant,319,289,2073,1730,409,316,1.744,1.453,1
+ministral-3:3b,RGPD,rct_160,considérant,52,42,358,289,72,51,0.779,0.534,1
+ministral-3:3b,RGPD,rct_166,considérant,166,138,1100,914,225,165,1.088,1.096,1
+ministral-3:3b,RGPD,art_1,article,103,92,650,579,124,105,0.849,0.787,1
+ministral-3:3b,RGPD,art_12,article,665,595,4232,3660,936,724,3.591,2.786,1
+ministral-3:3b,RGPD,art_16,article,62,60,430,385,88,69,0.841,0.508,1
+ministral-3:3b,RGPD,art_32,article,338,292,2182,1836,467,344,1.802,1.43,1
+ministral-3:3b,RGPD,art_38,article,302,236,1882,1438,401,266,1.791,1.522,1
+ministral-3:3b,RGPD,art_58,article,820,735,5338,4566,1210,964,4.501,3.693,1
+ministral-3:3b,RGPD,art_64,article,630,619,3853,3694,950,786,3.57,3.196,1
+ministral-3:3b,RGPD,art_73,article,37,43,211,221,51,51,0.509,0.538,1
+ministral-3:3b,RGPD,art_78,article,194,174,1234,1101,276,213,1.471,1.127,1
+ministral-3:3b,RGPD,art_81,article,171,147,1117,901,240,167,1.155,1.112,1
+ministral-3:3b,RGPD,art_96,article,67,54,431,361,85,69,0.735,0.505,1
+ministral-3:3b,RGPD,art_99,article,78,77,472,460,119,113,0.776,0.748,1
+ministral-3:3b,AI Act,rct_3,considérant,338,295,2194,1830,461,339,1.788,1.552,1
+ministral-3:3b,AI Act,rct_26,considérant,95,83,611,518,134,95,1.094,0.759,1
+ministral-3:3b,AI Act,rct_54,considérant,307,249,2044,1621,431,304,1.77,1.632,1
+ministral-3:3b,AI Act,rct_65,considérant,445,369,3016,2467,629,424,2.453,1.893,1
+ministral-3:3b,AI Act,rct_81,considérant,212,169,1334,1143,266,191,1.543,1.061,1
+ministral-3:3b,AI Act,rct_90,considérant,88,68,595,482,117,79,0.796,0.78,1
+ministral-3:3b,AI Act,rct_92,considérant,158,134,1027,885,221,159,1.122,1.102,1
+ministral-3:3b,AI Act,rct_102,considérant,170,146,1157,960,244,173,1.054,1.081,1
+ministral-3:3b,AI Act,rct_116,considérant,194,159,1289,1045,276,184,1.497,1.108,1
+ministral-3:3b,AI Act,rct_126,considérant,110,92,735,622,171,119,1.067,0.82,1
+ministral-3:3b,AI Act,rct_174,considérant,261,222,1607,1418,360,263,1.567,1.451,1
+ministral-3:3b,AI Act,rct_176,considérant,145,139,937,846,211,165,1.102,1.014,1
+ministral-3:3b,AI Act,art_12,article,206,202,1359,1193,324,269,1.523,1.504,1
+ministral-3:3b,AI Act,art_14,article,557,513,3554,3150,780,623,3.226,2.459,1
+ministral-3:3b,AI Act,art_42,article,137,129,890,825,220,162,1.163,1.107,1
+ministral-3:3b,AI Act,art_48,article,239,232,1516,1408,384,291,1.584,1.524,1
+ministral-3:3b,AI Act,art_53,article,608,545,3912,3532,924,694,3.535,2.784,1
+ministral-3:3b,AI Act,art_72,article,414,360,2721,2374,606,438,2.506,1.861,1
+ministral-3:3b,AI Act,art_76,article,325,308,2026,1919,481,376,1.799,1.56,1
+ministral-3:3b,AI Act,art_79,article,833,851,5390,5309,1290,1042,4.97,3.966,1
+ministral-3:3b,AI Act,art_89,article,170,149,1041,982,239,182,1.114,1.133,1
+ministral-3:3b,AI Act,art_100,article,581,545,3756,3492,855,678,3.253,2.722,1
+ministral-3:3b,AI Act,art_103,article,78,75,479,478,151,125,1.051,0.8,1
+ministral-3:3b,AI Act,art_111,article,296,279,1743,1611,451,359,1.81,1.621,1
+ministral-3:3b,Métier,email_1,email,55,53,332,292,80,62,0.824,1.008,1
+ministral-3:3b,Métier,email_2,email,53,44,369,279,95,63,1.07,1.108,1
+ministral-3:3b,Métier,email_3,email,48,48,283,269,70,60,0.827,0.697,1
+ministral-3:3b,Métier,email_4,email,47,45,306,231,64,51,0.58,1.008,1
+ministral-3:3b,Métier,facture_1,facture,122,93,668,600,293,253,2.198,1.588,1
+ministral-3:3b,Métier,facture_2,facture,72,56,360,352,153,143,1.094,1.094,1
+ministral-3:3b,Métier,facture_3,facture,49,35,261,231,125,111,0.851,0.777,1
+ministral-3:3b,Métier,facture_4,facture,45,29,237,225,114,102,0.869,0.768,1
+ministral-3:3b,Métier,compte_rendu_1,compte_rendu,77,67,481,442,104,89,0.76,0.853,1
+ministral-3:3b,Métier,compte_rendu_2,compte_rendu,70,55,461,368,105,73,0.79,0.756,1
+ministral-3:3b,Métier,compte_rendu_3,compte_rendu,59,52,425,378,90,68,0.765,0.844,1
+ministral-3:3b,Métier,compte_rendu_4,compte_rendu,67,53,436,355,100,74,0.803,0.889,1
+ministral-3:3b,Métier,oral_1,oral,52,54,308,279,84,72,2.41,1.719,1
+ministral-3:3b,Métier,oral_2,oral,53,51,299,280,80,68,1.656,1.724,1
+ministral-3:3b,Métier,oral_3,oral,50,38,247,216,65,54,0.78,0.654,1
+ministral-3:3b,Métier,oral_4,oral,52,43,295,270,73,52,0.875,0.633,1
+ministral-3:3b,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,100,80,0.887,0.893,1
+ministral-3:3b,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,76,63,1.911,1.014,1
+ministral-3:3b,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,74,55,1.361,0.513,1
+ministral-3:3b,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,68,58,0.774,0.506,1
+phi4-mini:latest,RGPD,rct_27,considérant,34,29,230,178,44,33,2.62,1.639,0
+phi4-mini:latest,RGPD,rct_31,considérant,168,138,1191,923,214,153,8.631,6.757,0
+phi4-mini:latest,RGPD,rct_58,considérant,151,144,988,912,197,164,1.079,1.077,0
+phi4-mini:latest,RGPD,rct_82,considérant,66,55,442,378,88,63,0.684,0.498,0
+phi4-mini:latest,RGPD,rct_108,considérant,280,233,1939,1596,369,256,1.526,1.101,0
+phi4-mini:latest,RGPD,rct_129,considérant,379,343,2586,2260,519,389,2.291,1.766,0
+phi4-mini:latest,RGPD,rct_132,considérant,46,37,336,282,65,46,0.551,0.545,0
+phi4-mini:latest,RGPD,rct_143,considérant,588,495,3764,3068,771,563,3.225,2.183,0
+phi4-mini:latest,RGPD,rct_147,considérant,77,59,512,387,104,73,0.706,0.724,0
+phi4-mini:latest,RGPD,rct_154,considérant,319,289,2073,1730,405,309,1.911,1.544,0
+phi4-mini:latest,RGPD,rct_160,considérant,52,42,358,289,68,49,0.774,0.505,0
+phi4-mini:latest,RGPD,rct_166,considérant,166,138,1100,914,218,158,1.096,1.106,0
+phi4-mini:latest,RGPD,art_1,article,103,92,650,579,125,104,0.69,0.717,0
+phi4-mini:latest,RGPD,art_12,article,665,595,4232,3660,896,694,3.227,2.804,0
+phi4-mini:latest,RGPD,art_16,article,62,60,430,385,86,67,0.729,0.525,0
+phi4-mini:latest,RGPD,art_32,article,338,292,2182,1836,461,340,1.872,1.435,0
+phi4-mini:latest,RGPD,art_38,article,302,236,1882,1438,404,264,1.846,1.446,0
+phi4-mini:latest,RGPD,art_58,article,820,735,5338,4566,1166,922,4.521,3.559,0
+phi4-mini:latest,RGPD,art_64,article,630,619,3853,3694,906,756,3.559,2.731,0
+phi4-mini:latest,RGPD,art_73,article,37,43,211,221,50,50,0.447,0.518,0
+phi4-mini:latest,RGPD,art_78,article,194,174,1234,1101,281,199,1.519,1.111,0
+phi4-mini:latest,RGPD,art_81,article,171,147,1117,901,244,164,1.144,1.13,0
+phi4-mini:latest,RGPD,art_96,article,67,54,431,361,81,62,0.774,0.554,0
+phi4-mini:latest,RGPD,art_99,article,78,77,472,460,111,104,0.773,0.75,0
+phi4-mini:latest,AI Act,rct_3,considérant,338,295,2194,1830,441,330,1.852,1.429,0
+phi4-mini:latest,AI Act,rct_26,considérant,95,83,611,518,131,94,1.057,0.685,0
+phi4-mini:latest,AI Act,rct_54,considérant,307,249,2044,1621,422,288,1.829,1.549,0
+phi4-mini:latest,AI Act,rct_65,considérant,445,369,3016,2467,602,406,2.551,1.881,0
+phi4-mini:latest,AI Act,rct_81,considérant,212,169,1334,1143,253,189,1.122,1.108,0
+phi4-mini:latest,AI Act,rct_90,considérant,88,68,595,482,115,78,0.684,0.719,0
+phi4-mini:latest,AI Act,rct_92,considérant,158,134,1027,885,210,153,1.068,1.095,0
+phi4-mini:latest,AI Act,rct_102,considérant,170,146,1157,960,226,169,1.343,1.15,0
+phi4-mini:latest,AI Act,rct_116,considérant,194,159,1289,1045,261,181,1.526,0.994,0
+phi4-mini:latest,AI Act,rct_126,considérant,110,92,735,622,154,109,1.064,0.676,0
+phi4-mini:latest,AI Act,rct_174,considérant,261,222,1607,1418,340,254,1.49,1.088,0
+phi4-mini:latest,AI Act,rct_176,considérant,145,139,937,846,200,161,1.115,1.1,0
+phi4-mini:latest,AI Act,art_12,article,206,202,1359,1193,308,263,1.461,1.471,0
+phi4-mini:latest,AI Act,art_14,article,557,513,3554,3150,759,616,2.894,2.362,0
+phi4-mini:latest,AI Act,art_42,article,137,129,890,825,197,151,1.109,0.997,0
+phi4-mini:latest,AI Act,art_48,article,239,232,1516,1408,374,284,1.517,1.488,0
+phi4-mini:latest,AI Act,art_53,article,608,545,3912,3532,866,670,3.265,3.258,0
+phi4-mini:latest,AI Act,art_72,article,414,360,2721,2374,573,428,2.264,1.8,0
+phi4-mini:latest,AI Act,art_76,article,325,308,2026,1919,456,367,1.883,1.554,0
+phi4-mini:latest,AI Act,art_79,article,833,851,5390,5309,1230,1007,4.605,4.154,0
+phi4-mini:latest,AI Act,art_89,article,170,149,1041,982,222,179,1.208,1.075,0
+phi4-mini:latest,AI Act,art_100,article,581,545,3756,3492,822,649,3.254,2.703,0
+phi4-mini:latest,AI Act,art_103,article,78,75,479,478,132,108,1.0,0.793,0
+phi4-mini:latest,AI Act,art_111,article,296,279,1743,1611,418,337,1.833,1.548,0
+phi4-mini:latest,Métier,email_1,email,55,53,332,292,74,61,0.784,0.505,0
+phi4-mini:latest,Métier,email_2,email,53,44,369,279,88,55,0.725,0.513,0
+phi4-mini:latest,Métier,email_3,email,48,48,283,269,65,59,0.797,0.548,0
+phi4-mini:latest,Métier,email_4,email,47,45,306,231,63,51,0.508,0.532,0
+phi4-mini:latest,Métier,facture_1,facture,122,93,668,600,230,195,1.122,1.125,0
+phi4-mini:latest,Métier,facture_2,facture,72,56,360,352,119,117,0.784,0.792,0
+phi4-mini:latest,Métier,facture_3,facture,49,35,261,231,94,84,0.741,0.694,0
+phi4-mini:latest,Métier,facture_4,facture,45,29,237,225,88,79,0.741,0.71,0
+phi4-mini:latest,Métier,compte_rendu_1,compte_rendu,77,67,481,442,102,86,0.723,0.743,0
+phi4-mini:latest,Métier,compte_rendu_2,compte_rendu,70,55,461,368,102,68,0.72,1.788,0
+phi4-mini:latest,Métier,compte_rendu_3,compte_rendu,59,52,425,378,86,66,1.026,0.795,0
+phi4-mini:latest,Métier,compte_rendu_4,compte_rendu,67,53,436,355,96,71,0.75,0.739,0
+phi4-mini:latest,Métier,oral_1,oral,52,54,308,279,81,68,0.748,0.741,0
+phi4-mini:latest,Métier,oral_2,oral,53,51,299,280,74,61,0.725,0.514,0
+phi4-mini:latest,Métier,oral_3,oral,50,38,247,216,63,50,0.54,0.528,0
+phi4-mini:latest,Métier,oral_4,oral,52,43,295,270,75,50,0.759,0.514,0
+phi4-mini:latest,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,94,78,0.749,0.724,0
+phi4-mini:latest,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,74,61,0.748,0.504,0
+phi4-mini:latest,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,71,55,0.738,0.503,0
+phi4-mini:latest,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,65,57,0.751,0.54,0
+tinyllama:latest,RGPD,rct_27,considérant,34,29,230,178,56,37,0.861,0.584,1
+tinyllama:latest,RGPD,rct_31,considérant,168,138,1191,923,296,175,3.953,2.388,1
+tinyllama:latest,RGPD,rct_58,considérant,151,144,988,912,249,189,2.505,2.411,1
+tinyllama:latest,RGPD,rct_82,considérant,66,55,442,378,118,70,1.436,1.359,1
+tinyllama:latest,RGPD,rct_108,considérant,280,233,1939,1596,470,310,4.898,3.658,1
+tinyllama:latest,RGPD,rct_129,considérant,379,343,2586,2260,683,457,7.567,4.868,1
+tinyllama:latest,RGPD,rct_132,considérant,46,37,336,282,87,58,1.383,0.754,1
+tinyllama:latest,RGPD,rct_143,considérant,588,495,3764,3068,993,660,10.708,7.496,1
+tinyllama:latest,RGPD,rct_147,considérant,77,59,512,387,156,91,2.387,1.386,1
+tinyllama:latest,RGPD,rct_154,considérant,319,289,2073,1730,510,343,4.979,3.716,1
+tinyllama:latest,RGPD,rct_160,considérant,52,42,358,289,89,55,1.385,0.752,1
+tinyllama:latest,RGPD,rct_166,considérant,166,138,1100,914,287,181,3.628,2.392,1
+tinyllama:latest,RGPD,art_1,article,103,92,650,579,159,115,2.372,1.434,1
+tinyllama:latest,RGPD,art_12,article,665,595,4232,3660,1129,763,9.219,0.893,1
+tinyllama:latest,RGPD,art_16,article,62,60,430,385,112,79,0.333,0.344,1
+tinyllama:latest,RGPD,art_32,article,338,292,2182,1836,613,387,0.831,0.509,1
+tinyllama:latest,RGPD,art_38,article,302,236,1882,1438,505,275,0.661,0.581,1
+tinyllama:latest,RGPD,art_58,article,820,735,5338,4566,1466,1065,1.684,1.244,1
+tinyllama:latest,RGPD,art_64,article,630,619,3853,3694,1109,842,1.25,1.026,1
+tinyllama:latest,RGPD,art_73,article,37,43,211,221,59,56,0.259,0.269,1
+tinyllama:latest,RGPD,art_78,article,194,174,1234,1101,339,249,0.627,0.45,1
+tinyllama:latest,RGPD,art_81,article,171,147,1117,901,294,186,0.61,0.451,1
+tinyllama:latest,RGPD,art_96,article,67,54,431,361,105,75,0.383,0.356,1
+tinyllama:latest,RGPD,art_99,article,78,77,472,460,139,124,0.467,0.393,1
+tinyllama:latest,AI Act,rct_3,considérant,338,295,2194,1830,588,381,0.86,0.517,1
+tinyllama:latest,AI Act,rct_26,considérant,95,83,611,518,172,113,0.391,0.385,1
+tinyllama:latest,AI Act,rct_54,considérant,307,249,2044,1621,552,357,0.783,0.564,1
+tinyllama:latest,AI Act,rct_65,considérant,445,369,3016,2467,828,515,1.003,0.715,1
+tinyllama:latest,AI Act,rct_81,considérant,212,169,1334,1143,333,207,0.525,0.412,1
+tinyllama:latest,AI Act,rct_90,considérant,88,68,595,482,153,94,0.464,0.337,1
+tinyllama:latest,AI Act,rct_92,considérant,158,134,1027,885,280,181,0.553,0.442,1
+tinyllama:latest,AI Act,rct_102,considérant,170,146,1157,960,302,207,0.616,0.471,1
+tinyllama:latest,AI Act,rct_116,considérant,194,159,1289,1045,360,228,0.62,0.481,1
+tinyllama:latest,AI Act,rct_126,considérant,110,92,735,622,210,133,0.506,0.3,1
+tinyllama:latest,AI Act,rct_174,considérant,261,222,1607,1418,445,307,0.658,0.584,1
+tinyllama:latest,AI Act,rct_176,considérant,145,139,937,846,266,183,0.578,0.466,1
+tinyllama:latest,AI Act,art_12,article,206,202,1359,1193,384,297,0.633,0.564,1
+tinyllama:latest,AI Act,art_14,article,557,513,3554,3150,968,728,1.144,0.905,1
+tinyllama:latest,AI Act,art_42,article,137,129,890,825,251,193,0.458,0.5,1
+tinyllama:latest,AI Act,art_48,article,239,232,1516,1408,454,338,0.609,0.59,1
+tinyllama:latest,AI Act,art_53,article,608,545,3912,3532,1110,818,1.313,1.047,1
+tinyllama:latest,AI Act,art_72,article,414,360,2721,2374,743,505,0.972,0.717,1
+tinyllama:latest,AI Act,art_76,article,325,308,2026,1919,582,428,0.856,0.667,1
+tinyllama:latest,AI Act,art_79,article,833,851,5390,5309,1568,1210,2.136,1.446,1
+tinyllama:latest,AI Act,art_89,article,170,149,1041,982,282,218,0.547,0.445,1
+tinyllama:latest,AI Act,art_100,article,581,545,3756,3492,1032,773,1.542,0.976,1
+tinyllama:latest,AI Act,art_103,article,78,75,479,478,173,136,0.474,0.488,1
+tinyllama:latest,AI Act,art_111,article,296,279,1743,1611,516,394,0.654,0.683,1
+tinyllama:latest,Métier,email_1,email,55,53,332,292,99,70,0.392,0.357,1
+tinyllama:latest,Métier,email_2,email,53,44,369,279,115,72,0.359,0.325,1
+tinyllama:latest,Métier,email_3,email,48,48,283,269,90,72,0.343,0.345,1
+tinyllama:latest,Métier,email_4,email,47,45,306,231,87,56,0.358,0.264,1
+tinyllama:latest,Métier,facture_1,facture,122,93,668,600,316,276,0.623,0.559,1
+tinyllama:latest,Métier,facture_2,facture,72,56,360,352,164,161,0.44,0.384,1
+tinyllama:latest,Métier,facture_3,facture,49,35,261,231,132,116,0.494,0.299,1
+tinyllama:latest,Métier,facture_4,facture,45,29,237,225,124,108,0.335,0.324,1
+tinyllama:latest,Métier,compte_rendu_1,compte_rendu,77,67,481,442,129,99,0.462,0.393,1
+tinyllama:latest,Métier,compte_rendu_2,compte_rendu,70,55,461,368,138,83,0.482,0.281,1
+tinyllama:latest,Métier,compte_rendu_3,compte_rendu,59,52,425,378,118,78,0.334,0.335,1
+tinyllama:latest,Métier,compte_rendu_4,compte_rendu,67,53,436,355,123,81,0.344,0.348,1
+tinyllama:latest,Métier,oral_1,oral,52,54,308,279,105,76,0.368,0.342,1
+tinyllama:latest,Métier,oral_2,oral,53,51,299,280,94,80,0.359,0.329,1
+tinyllama:latest,Métier,oral_3,oral,50,38,247,216,77,60,0.334,0.276,1
+tinyllama:latest,Métier,oral_4,oral,52,43,295,270,97,61,0.4,0.278,1
+tinyllama:latest,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,124,93,0.409,0.375,1
+tinyllama:latest,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,101,67,0.334,0.313,1
+tinyllama:latest,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,87,59,0.346,0.273,1
+tinyllama:latest,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,86,64,0.399,0.286,1
+mistral:7b,RGPD,rct_27,considérant,34,29,230,178,61,37,6.576,4.653,1
+mistral:7b,RGPD,rct_31,considérant,168,138,1191,923,301,162,11.164,2.167,1
+mistral:7b,RGPD,rct_58,considérant,151,144,988,912,261,171,2.99,2.158,1
+mistral:7b,RGPD,rct_82,considérant,66,55,442,378,126,69,1.448,1.112,1
+mistral:7b,RGPD,rct_108,considérant,280,233,1939,1596,493,286,4.041,3.038,1
+mistral:7b,RGPD,rct_129,considérant,379,343,2586,2260,715,433,6.046,3.917,1
+mistral:7b,RGPD,rct_132,considérant,46,37,336,282,88,56,1.642,1.007,1
+mistral:7b,RGPD,rct_143,considérant,588,495,3764,3068,1045,628,9.087,5.209,1
+mistral:7b,RGPD,rct_147,considérant,77,59,512,387,164,88,2.164,1.485,1
+mistral:7b,RGPD,rct_154,considérant,319,289,2073,1730,541,332,4.975,3.025,1
+mistral:7b,RGPD,rct_160,considérant,52,42,358,289,100,56,1.505,1.008,1
+mistral:7b,RGPD,rct_166,considérant,166,138,1100,914,294,174,2.971,2.258,1
+mistral:7b,RGPD,art_1,article,103,92,650,579,165,111,2.211,1.47,1
+mistral:7b,RGPD,art_12,article,665,595,4232,3660,1197,758,10.163,6.419,1
+mistral:7b,RGPD,art_16,article,62,60,430,385,114,73,1.657,1.655,1
+mistral:7b,RGPD,art_32,article,338,292,2182,1836,620,362,5.247,3.128,1
+mistral:7b,RGPD,art_38,article,302,236,1882,1438,516,271,3.886,3.192,1
+mistral:7b,RGPD,art_58,article,820,735,5338,4566,1506,1021,12.794,8.155,1
+mistral:7b,RGPD,art_64,article,630,619,3853,3694,1176,826,10.107,6.9,1
+mistral:7b,RGPD,art_73,article,37,43,211,221,61,52,1.115,1.056,1
+mistral:7b,RGPD,art_78,article,194,174,1234,1101,360,237,3.153,2.319,1
+mistral:7b,RGPD,art_81,article,171,147,1117,901,306,174,3.119,2.278,1
+mistral:7b,RGPD,art_96,article,67,54,431,361,106,71,1.475,1.485,1
+mistral:7b,RGPD,art_99,article,78,77,472,460,150,121,2.176,1.52,1
+mistral:7b,AI Act,rct_3,considérant,338,295,2194,1830,619,354,5.413,3.788,1
+mistral:7b,AI Act,rct_26,considérant,95,83,611,518,174,103,2.306,1.632,1
+mistral:7b,AI Act,rct_54,considérant,307,249,2044,1621,587,333,5.28,3.178,1
+mistral:7b,AI Act,rct_65,considérant,445,369,3016,2467,861,458,7.007,3.973,1
+mistral:7b,AI Act,rct_81,considérant,212,169,1334,1143,354,200,3.388,2.62,1
+mistral:7b,AI Act,rct_90,considérant,88,68,595,482,160,88,2.342,1.785,1
+mistral:7b,AI Act,rct_92,considérant,158,134,1027,885,283,169,3.053,3.657,1
+mistral:7b,AI Act,rct_102,considérant,170,146,1157,960,324,183,3.111,2.306,1
+mistral:7b,AI Act,rct_116,considérant,194,159,1289,1045,353,202,3.163,2.307,1
+mistral:7b,AI Act,rct_126,considérant,110,92,735,622,219,131,2.364,1.547,1
+mistral:7b,AI Act,rct_174,considérant,261,222,1607,1418,461,288,3.888,3.261,1
+mistral:7b,AI Act,rct_176,considérant,145,139,937,846,278,173,3.111,2.246,1
+mistral:7b,AI Act,art_12,article,206,202,1359,1193,413,281,3.909,3.569,1
+mistral:7b,AI Act,art_14,article,557,513,3554,3150,1017,682,7.84,6.291,1
+mistral:7b,AI Act,art_42,article,137,129,890,825,272,181,3.102,2.865,1
+mistral:7b,AI Act,art_48,article,239,232,1516,1408,486,327,4.221,3.113,1
+mistral:7b,AI Act,art_53,article,608,545,3912,3532,1151,748,9.612,6.198,1
+mistral:7b,AI Act,art_72,article,414,360,2721,2374,738,469,6.123,3.929,1
+mistral:7b,AI Act,art_76,article,325,308,2026,1919,587,391,5.372,3.144,1
+mistral:7b,AI Act,art_79,article,833,851,5390,5309,1594,1097,13.448,10.184,1
+mistral:7b,AI Act,art_89,article,170,149,1041,982,301,201,3.315,2.291,1
+mistral:7b,AI Act,art_100,article,581,545,3756,3492,1076,716,8.918,6.097,1
+mistral:7b,AI Act,art_103,article,78,75,479,478,187,136,2.24,2.327,1
+mistral:7b,AI Act,art_111,article,296,279,1743,1611,538,378,5.288,3.304,1
+mistral:7b,Métier,email_1,email,55,53,332,292,101,64,1.55,1.161,1
+mistral:7b,Métier,email_2,email,53,44,369,279,119,65,1.623,1.509,1
+mistral:7b,Métier,email_3,email,48,48,283,269,91,65,1.559,1.518,1
+mistral:7b,Métier,email_4,email,47,45,306,231,92,53,1.543,1.126,1
+mistral:7b,Métier,facture_1,facture,122,93,668,600,319,267,3.096,3.113,1
+mistral:7b,Métier,facture_2,facture,72,56,360,352,163,153,2.213,2.545,1
+mistral:7b,Métier,facture_3,facture,49,35,261,231,136,117,2.341,1.588,1
+mistral:7b,Métier,facture_4,facture,45,29,237,225,126,104,1.991,1.675,1
+mistral:7b,Métier,compte_rendu_1,compte_rendu,77,67,481,442,136,93,2.354,1.531,1
+mistral:7b,Métier,compte_rendu_2,compte_rendu,70,55,461,368,138,79,2.199,1.51,1
+mistral:7b,Métier,compte_rendu_3,compte_rendu,59,52,425,378,119,70,1.467,1.485,1
+mistral:7b,Métier,compte_rendu_4,compte_rendu,67,53,436,355,127,81,1.549,1.412,1
+mistral:7b,Métier,oral_1,oral,52,54,308,279,115,75,1.531,1.558,1
+mistral:7b,Métier,oral_2,oral,53,51,299,280,97,75,1.513,1.416,1
+mistral:7b,Métier,oral_3,oral,50,38,247,216,76,58,1.488,1.195,1
+mistral:7b,Métier,oral_4,oral,52,43,295,270,99,56,1.813,1.114,1
+mistral:7b,Métier,prompt_systeme_1,prompt_systeme,67,63,442,397,124,88,1.547,1.566,1
+mistral:7b,Métier,prompt_systeme_2,prompt_systeme,59,55,389,343,104,63,1.51,1.126,1
+mistral:7b,Métier,prompt_systeme_3,prompt_systeme,50,44,318,262,89,57,1.587,1.122,1
+mistral:7b,Métier,prompt_systeme_4,prompt_systeme,45,41,294,286,86,64,1.519,1.052,1

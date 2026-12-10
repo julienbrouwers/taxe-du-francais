@@ -1,0 +1,1001 @@
+model,sentence,register,lang,variant,text,tokens
+gpt-5.5,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,19
+gpt-5.5,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+gpt-5.5,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,22
+gpt-5.5,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,34
+gpt-5.5,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+gpt-5.5,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,26
+gpt-5.5,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+gpt-5.5,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+gpt-5.5,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,10
+gpt-5.5,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,16
+gpt-5.5,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,20
+gpt-5.5,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,20
+gpt-5.5,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,28
+gpt-5.5,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,39
+gpt-5.5,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,22
+gpt-5.5,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,35
+gpt-5.5,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,18
+gpt-5.5,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,18
+gpt-5.5,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+gpt-5.5,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,21
+gpt-5.5,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",26
+gpt-5.5,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",26
+gpt-5.5,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",32
+gpt-5.5,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",43
+gpt-5.5,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",27
+gpt-5.5,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",42
+gpt-5.5,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",22
+gpt-5.5,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",22
+gpt-5.5,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",23
+gpt-5.5,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",37
+gpt-5.5,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+gpt-5.5,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+gpt-5.5,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+gpt-5.5,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,28
+gpt-5.5,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,18
+gpt-5.5,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+gpt-5.5,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+gpt-5.5,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+gpt-5.5,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+gpt-5.5,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,18
+gpt-5.5,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+gpt-5.5,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+gpt-5.5,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",21
+gpt-5.5,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",31
+gpt-5.5,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",18
+gpt-5.5,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",29
+gpt-5.5,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",18
+gpt-5.5,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+gpt-5.5,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+gpt-5.5,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",23
+gpt-5.5,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+gpt-5.5,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+gpt-5.5,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,22
+gpt-5.5,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+gpt-5.5,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+gpt-5.5,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+gpt-5.5,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+gpt-5.5,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+gpt-5.5,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+gpt-5.5,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,18
+gpt-5.5,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+gpt-5.5,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,16
+gpt-5.5,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,25
+gpt-5.5,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,36
+gpt-5.5,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,18
+gpt-5.5,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,29
+gpt-5.5,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,15
+gpt-5.5,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+gpt-5.5,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+gpt-5.5,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,21
+gpt-5.5,8,heading,FR,lower,conditions générales de vente et modalités de règlement,8
+gpt-5.5,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,8
+gpt-5.5,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,12
+gpt-5.5,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,22
+gpt-5.5,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+gpt-5.5,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,15
+gpt-5.5,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+gpt-5.5,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+gpt-5.5,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+gpt-5.5,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,9
+gpt-5.5,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),18
+gpt-5.5,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),19
+gpt-5.5,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),21
+gpt-5.5,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),22
+gpt-5.5,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),19
+gpt-5.5,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),22
+gpt-5.5,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),14
+gpt-5.5,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),14
+gpt-5.5,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),14
+gpt-5.5,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),17
+gpt-5.5,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",22
+gpt-5.5,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",21
+gpt-5.5,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",26
+gpt-5.5,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",34
+gpt-5.5,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",23
+gpt-5.5,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",28
+gpt-5.5,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",21
+gpt-5.5,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",21
+gpt-5.5,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",22
+gpt-5.5,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",25
+gemini-3.8-flash,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,19
+gemini-3.8-flash,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+gemini-3.8-flash,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,23
+gemini-3.8-flash,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,31
+gemini-3.8-flash,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,20
+gemini-3.8-flash,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,23
+gemini-3.8-flash,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+gemini-3.8-flash,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+gemini-3.8-flash,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,9
+gemini-3.8-flash,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,12
+gemini-3.8-flash,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,22
+gemini-3.8-flash,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,22
+gemini-3.8-flash,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,28
+gemini-3.8-flash,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,38
+gemini-3.8-flash,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,24
+gemini-3.8-flash,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,34
+gemini-3.8-flash,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,17
+gemini-3.8-flash,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,17
+gemini-3.8-flash,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+gemini-3.8-flash,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,22
+gemini-3.8-flash,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",31
+gemini-3.8-flash,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",31
+gemini-3.8-flash,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",38
+gemini-3.8-flash,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",42
+gemini-3.8-flash,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",33
+gemini-3.8-flash,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",39
+gemini-3.8-flash,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",26
+gemini-3.8-flash,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",26
+gemini-3.8-flash,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",27
+gemini-3.8-flash,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",35
+gemini-3.8-flash,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+gemini-3.8-flash,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,20
+gemini-3.8-flash,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+gemini-3.8-flash,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,30
+gemini-3.8-flash,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,19
+gemini-3.8-flash,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+gemini-3.8-flash,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+gemini-3.8-flash,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+gemini-3.8-flash,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+gemini-3.8-flash,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,16
+gemini-3.8-flash,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",20
+gemini-3.8-flash,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+gemini-3.8-flash,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",21
+gemini-3.8-flash,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",27
+gemini-3.8-flash,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",18
+gemini-3.8-flash,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",26
+gemini-3.8-flash,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",17
+gemini-3.8-flash,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+gemini-3.8-flash,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+gemini-3.8-flash,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",23
+gemini-3.8-flash,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+gemini-3.8-flash,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+gemini-3.8-flash,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,22
+gemini-3.8-flash,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,29
+gemini-3.8-flash,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+gemini-3.8-flash,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,29
+gemini-3.8-flash,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+gemini-3.8-flash,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+gemini-3.8-flash,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,14
+gemini-3.8-flash,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,17
+gemini-3.8-flash,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,19
+gemini-3.8-flash,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,18
+gemini-3.8-flash,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,25
+gemini-3.8-flash,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,35
+gemini-3.8-flash,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,20
+gemini-3.8-flash,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,28
+gemini-3.8-flash,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,15
+gemini-3.8-flash,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+gemini-3.8-flash,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+gemini-3.8-flash,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,18
+gemini-3.8-flash,8,heading,FR,lower,conditions générales de vente et modalités de règlement,8
+gemini-3.8-flash,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,8
+gemini-3.8-flash,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,11
+gemini-3.8-flash,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,19
+gemini-3.8-flash,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+gemini-3.8-flash,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,14
+gemini-3.8-flash,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+gemini-3.8-flash,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+gemini-3.8-flash,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+gemini-3.8-flash,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,9
+gemini-3.8-flash,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),20
+gemini-3.8-flash,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),21
+gemini-3.8-flash,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),23
+gemini-3.8-flash,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),24
+gemini-3.8-flash,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),21
+gemini-3.8-flash,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),24
+gemini-3.8-flash,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),14
+gemini-3.8-flash,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),14
+gemini-3.8-flash,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),15
+gemini-3.8-flash,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),19
+gemini-3.8-flash,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",24
+gemini-3.8-flash,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",24
+gemini-3.8-flash,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",27
+gemini-3.8-flash,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",35
+gemini-3.8-flash,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",24
+gemini-3.8-flash,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",28
+gemini-3.8-flash,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",23
+gemini-3.8-flash,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",23
+gemini-3.8-flash,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",23
+gemini-3.8-flash,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",26
+mistral-large-2512,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,18
+mistral-large-2512,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,18
+mistral-large-2512,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,22
+mistral-large-2512,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,36
+mistral-large-2512,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+mistral-large-2512,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,27
+mistral-large-2512,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+mistral-large-2512,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+mistral-large-2512,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,12
+mistral-large-2512,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,21
+mistral-large-2512,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,21
+mistral-large-2512,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,21
+mistral-large-2512,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,27
+mistral-large-2512,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,44
+mistral-large-2512,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,22
+mistral-large-2512,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,41
+mistral-large-2512,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,19
+mistral-large-2512,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,19
+mistral-large-2512,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,20
+mistral-large-2512,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,27
+mistral-large-2512,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",33
+mistral-large-2512,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",33
+mistral-large-2512,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",37
+mistral-large-2512,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",53
+mistral-large-2512,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",34
+mistral-large-2512,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",52
+mistral-large-2512,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",28
+mistral-large-2512,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",28
+mistral-large-2512,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",29
+mistral-large-2512,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",49
+mistral-large-2512,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,18
+mistral-large-2512,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+mistral-large-2512,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+mistral-large-2512,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,30
+mistral-large-2512,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,18
+mistral-large-2512,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+mistral-large-2512,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+mistral-large-2512,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+mistral-large-2512,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+mistral-large-2512,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,22
+mistral-large-2512,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",21
+mistral-large-2512,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",21
+mistral-large-2512,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",24
+mistral-large-2512,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",37
+mistral-large-2512,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",21
+mistral-large-2512,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",34
+mistral-large-2512,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",18
+mistral-large-2512,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+mistral-large-2512,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+mistral-large-2512,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",31
+mistral-large-2512,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+mistral-large-2512,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+mistral-large-2512,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,24
+mistral-large-2512,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,35
+mistral-large-2512,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+mistral-large-2512,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,35
+mistral-large-2512,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,15
+mistral-large-2512,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+mistral-large-2512,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+mistral-large-2512,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,24
+mistral-large-2512,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+mistral-large-2512,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+mistral-large-2512,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,26
+mistral-large-2512,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,42
+mistral-large-2512,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,17
+mistral-large-2512,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,37
+mistral-large-2512,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,17
+mistral-large-2512,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+mistral-large-2512,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+mistral-large-2512,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,27
+mistral-large-2512,8,heading,FR,lower,conditions générales de vente et modalités de règlement,10
+mistral-large-2512,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,10
+mistral-large-2512,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,13
+mistral-large-2512,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,24
+mistral-large-2512,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+mistral-large-2512,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,18
+mistral-large-2512,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+mistral-large-2512,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+mistral-large-2512,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+mistral-large-2512,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,19
+mistral-large-2512,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),18
+mistral-large-2512,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),19
+mistral-large-2512,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),20
+mistral-large-2512,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),27
+mistral-large-2512,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),19
+mistral-large-2512,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),27
+mistral-large-2512,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),15
+mistral-large-2512,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),15
+mistral-large-2512,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),17
+mistral-large-2512,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),23
+mistral-large-2512,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",23
+mistral-large-2512,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",22
+mistral-large-2512,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",27
+mistral-large-2512,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",39
+mistral-large-2512,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",23
+mistral-large-2512,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",31
+mistral-large-2512,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",22
+mistral-large-2512,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",22
+mistral-large-2512,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",25
+mistral-large-2512,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",31
+qwen2.5:3b,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,20
+qwen2.5:3b,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,20
+qwen2.5:3b,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,25
+qwen2.5:3b,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,35
+qwen2.5:3b,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+qwen2.5:3b,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,26
+qwen2.5:3b,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+qwen2.5:3b,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+qwen2.5:3b,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,10
+qwen2.5:3b,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,16
+qwen2.5:3b,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,25
+qwen2.5:3b,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,25
+qwen2.5:3b,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,32
+qwen2.5:3b,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,40
+qwen2.5:3b,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,27
+qwen2.5:3b,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,38
+qwen2.5:3b,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,18
+qwen2.5:3b,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,18
+qwen2.5:3b,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+qwen2.5:3b,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,23
+qwen2.5:3b,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",35
+qwen2.5:3b,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",35
+qwen2.5:3b,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",38
+qwen2.5:3b,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",48
+qwen2.5:3b,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",35
+qwen2.5:3b,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",46
+qwen2.5:3b,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",27
+qwen2.5:3b,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",27
+qwen2.5:3b,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",27
+qwen2.5:3b,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",43
+qwen2.5:3b,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,20
+qwen2.5:3b,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,20
+qwen2.5:3b,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,25
+qwen2.5:3b,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,30
+qwen2.5:3b,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,19
+qwen2.5:3b,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+qwen2.5:3b,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+qwen2.5:3b,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+qwen2.5:3b,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+qwen2.5:3b,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,19
+qwen2.5:3b,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",25
+qwen2.5:3b,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",23
+qwen2.5:3b,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",24
+qwen2.5:3b,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",33
+qwen2.5:3b,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",23
+qwen2.5:3b,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",31
+qwen2.5:3b,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",19
+qwen2.5:3b,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+qwen2.5:3b,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+qwen2.5:3b,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",24
+qwen2.5:3b,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+qwen2.5:3b,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+qwen2.5:3b,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,25
+qwen2.5:3b,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,31
+qwen2.5:3b,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+qwen2.5:3b,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,31
+qwen2.5:3b,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+qwen2.5:3b,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+qwen2.5:3b,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+qwen2.5:3b,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,19
+qwen2.5:3b,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,21
+qwen2.5:3b,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,21
+qwen2.5:3b,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,29
+qwen2.5:3b,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,39
+qwen2.5:3b,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,20
+qwen2.5:3b,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,32
+qwen2.5:3b,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,16
+qwen2.5:3b,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+qwen2.5:3b,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+qwen2.5:3b,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,21
+qwen2.5:3b,8,heading,FR,lower,conditions générales de vente et modalités de règlement,13
+qwen2.5:3b,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,13
+qwen2.5:3b,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,16
+qwen2.5:3b,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,22
+qwen2.5:3b,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,11
+qwen2.5:3b,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,14
+qwen2.5:3b,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+qwen2.5:3b,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+qwen2.5:3b,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+qwen2.5:3b,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,10
+qwen2.5:3b,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),21
+qwen2.5:3b,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),22
+qwen2.5:3b,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),23
+qwen2.5:3b,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),26
+qwen2.5:3b,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),22
+qwen2.5:3b,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),26
+qwen2.5:3b,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),15
+qwen2.5:3b,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),15
+qwen2.5:3b,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),15
+qwen2.5:3b,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),19
+qwen2.5:3b,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",26
+qwen2.5:3b,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",26
+qwen2.5:3b,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",31
+qwen2.5:3b,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",35
+qwen2.5:3b,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",25
+qwen2.5:3b,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",29
+qwen2.5:3b,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",22
+qwen2.5:3b,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",22
+qwen2.5:3b,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",22
+qwen2.5:3b,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",25
+qwen3.5:4b,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,19
+qwen3.5:4b,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+qwen3.5:4b,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,22
+qwen3.5:4b,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,33
+qwen3.5:4b,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+qwen3.5:4b,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,26
+qwen3.5:4b,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+qwen3.5:4b,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+qwen3.5:4b,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,10
+qwen3.5:4b,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,15
+qwen3.5:4b,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,22
+qwen3.5:4b,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,22
+qwen3.5:4b,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,26
+qwen3.5:4b,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,35
+qwen3.5:4b,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,24
+qwen3.5:4b,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,34
+qwen3.5:4b,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,18
+qwen3.5:4b,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,18
+qwen3.5:4b,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+qwen3.5:4b,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,22
+qwen3.5:4b,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",30
+qwen3.5:4b,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",30
+qwen3.5:4b,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",35
+qwen3.5:4b,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",46
+qwen3.5:4b,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",32
+qwen3.5:4b,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",44
+qwen3.5:4b,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",27
+qwen3.5:4b,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",27
+qwen3.5:4b,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",27
+qwen3.5:4b,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",43
+qwen3.5:4b,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,18
+qwen3.5:4b,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,18
+qwen3.5:4b,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+qwen3.5:4b,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,29
+qwen3.5:4b,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,18
+qwen3.5:4b,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,24
+qwen3.5:4b,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+qwen3.5:4b,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+qwen3.5:4b,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+qwen3.5:4b,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,19
+qwen3.5:4b,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",20
+qwen3.5:4b,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+qwen3.5:4b,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",21
+qwen3.5:4b,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",30
+qwen3.5:4b,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",19
+qwen3.5:4b,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",30
+qwen3.5:4b,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",18
+qwen3.5:4b,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+qwen3.5:4b,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+qwen3.5:4b,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",23
+qwen3.5:4b,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+qwen3.5:4b,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+qwen3.5:4b,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,22
+qwen3.5:4b,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+qwen3.5:4b,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+qwen3.5:4b,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+qwen3.5:4b,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+qwen3.5:4b,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+qwen3.5:4b,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+qwen3.5:4b,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,19
+qwen3.5:4b,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+qwen3.5:4b,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+qwen3.5:4b,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,24
+qwen3.5:4b,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,37
+qwen3.5:4b,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,19
+qwen3.5:4b,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,31
+qwen3.5:4b,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,16
+qwen3.5:4b,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+qwen3.5:4b,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+qwen3.5:4b,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,20
+qwen3.5:4b,8,heading,FR,lower,conditions générales de vente et modalités de règlement,8
+qwen3.5:4b,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,8
+qwen3.5:4b,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,11
+qwen3.5:4b,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,20
+qwen3.5:4b,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+qwen3.5:4b,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,14
+qwen3.5:4b,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+qwen3.5:4b,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+qwen3.5:4b,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+qwen3.5:4b,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,10
+qwen3.5:4b,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),20
+qwen3.5:4b,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),20
+qwen3.5:4b,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),20
+qwen3.5:4b,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),25
+qwen3.5:4b,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),20
+qwen3.5:4b,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),25
+qwen3.5:4b,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),15
+qwen3.5:4b,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),15
+qwen3.5:4b,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),15
+qwen3.5:4b,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),19
+qwen3.5:4b,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",23
+qwen3.5:4b,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",23
+qwen3.5:4b,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",29
+qwen3.5:4b,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",34
+qwen3.5:4b,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",25
+qwen3.5:4b,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",29
+qwen3.5:4b,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",22
+qwen3.5:4b,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",22
+qwen3.5:4b,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",22
+qwen3.5:4b,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",25
+llama3.2:3b,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,21
+llama3.2:3b,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,21
+llama3.2:3b,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,26
+llama3.2:3b,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,35
+llama3.2:3b,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+llama3.2:3b,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,26
+llama3.2:3b,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+llama3.2:3b,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+llama3.2:3b,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,10
+llama3.2:3b,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,16
+llama3.2:3b,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,25
+llama3.2:3b,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,25
+llama3.2:3b,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,32
+llama3.2:3b,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,40
+llama3.2:3b,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,27
+llama3.2:3b,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,38
+llama3.2:3b,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,18
+llama3.2:3b,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,18
+llama3.2:3b,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+llama3.2:3b,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,23
+llama3.2:3b,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",31
+llama3.2:3b,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",31
+llama3.2:3b,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",34
+llama3.2:3b,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",44
+llama3.2:3b,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",31
+llama3.2:3b,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",42
+llama3.2:3b,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",23
+llama3.2:3b,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",23
+llama3.2:3b,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",23
+llama3.2:3b,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",39
+llama3.2:3b,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,20
+llama3.2:3b,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,20
+llama3.2:3b,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,25
+llama3.2:3b,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,30
+llama3.2:3b,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,19
+llama3.2:3b,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+llama3.2:3b,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+llama3.2:3b,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+llama3.2:3b,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+llama3.2:3b,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,19
+llama3.2:3b,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",25
+llama3.2:3b,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",23
+llama3.2:3b,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",24
+llama3.2:3b,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",33
+llama3.2:3b,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",23
+llama3.2:3b,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",31
+llama3.2:3b,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",19
+llama3.2:3b,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+llama3.2:3b,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+llama3.2:3b,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",24
+llama3.2:3b,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+llama3.2:3b,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+llama3.2:3b,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,25
+llama3.2:3b,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,31
+llama3.2:3b,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,21
+llama3.2:3b,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,31
+llama3.2:3b,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+llama3.2:3b,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+llama3.2:3b,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+llama3.2:3b,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,19
+llama3.2:3b,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,22
+llama3.2:3b,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,22
+llama3.2:3b,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,29
+llama3.2:3b,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,39
+llama3.2:3b,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,20
+llama3.2:3b,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,32
+llama3.2:3b,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,16
+llama3.2:3b,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+llama3.2:3b,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+llama3.2:3b,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,21
+llama3.2:3b,8,heading,FR,lower,conditions générales de vente et modalités de règlement,13
+llama3.2:3b,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,13
+llama3.2:3b,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,16
+llama3.2:3b,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,22
+llama3.2:3b,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,11
+llama3.2:3b,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,14
+llama3.2:3b,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+llama3.2:3b,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+llama3.2:3b,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+llama3.2:3b,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,10
+llama3.2:3b,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),19
+llama3.2:3b,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),20
+llama3.2:3b,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),21
+llama3.2:3b,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),24
+llama3.2:3b,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),20
+llama3.2:3b,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),24
+llama3.2:3b,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),14
+llama3.2:3b,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),14
+llama3.2:3b,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),14
+llama3.2:3b,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),18
+llama3.2:3b,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",26
+llama3.2:3b,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",26
+llama3.2:3b,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",31
+llama3.2:3b,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",35
+llama3.2:3b,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",25
+llama3.2:3b,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",29
+llama3.2:3b,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",22
+llama3.2:3b,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",22
+llama3.2:3b,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",22
+llama3.2:3b,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",25
+ministral-3:3b,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,18
+ministral-3:3b,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,18
+ministral-3:3b,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,22
+ministral-3:3b,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,36
+ministral-3:3b,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+ministral-3:3b,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,27
+ministral-3:3b,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+ministral-3:3b,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+ministral-3:3b,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,12
+ministral-3:3b,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,21
+ministral-3:3b,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,21
+ministral-3:3b,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,21
+ministral-3:3b,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,27
+ministral-3:3b,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,44
+ministral-3:3b,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,22
+ministral-3:3b,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,41
+ministral-3:3b,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,19
+ministral-3:3b,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,19
+ministral-3:3b,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,20
+ministral-3:3b,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,27
+ministral-3:3b,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",33
+ministral-3:3b,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",33
+ministral-3:3b,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",37
+ministral-3:3b,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",53
+ministral-3:3b,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",34
+ministral-3:3b,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",52
+ministral-3:3b,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",28
+ministral-3:3b,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",28
+ministral-3:3b,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",29
+ministral-3:3b,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",49
+ministral-3:3b,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,18
+ministral-3:3b,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+ministral-3:3b,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+ministral-3:3b,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,30
+ministral-3:3b,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,18
+ministral-3:3b,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+ministral-3:3b,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+ministral-3:3b,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+ministral-3:3b,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+ministral-3:3b,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,22
+ministral-3:3b,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",21
+ministral-3:3b,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",21
+ministral-3:3b,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",24
+ministral-3:3b,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",37
+ministral-3:3b,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",21
+ministral-3:3b,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",34
+ministral-3:3b,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",18
+ministral-3:3b,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+ministral-3:3b,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+ministral-3:3b,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",31
+ministral-3:3b,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+ministral-3:3b,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+ministral-3:3b,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,24
+ministral-3:3b,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,35
+ministral-3:3b,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,20
+ministral-3:3b,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,35
+ministral-3:3b,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,15
+ministral-3:3b,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+ministral-3:3b,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+ministral-3:3b,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,24
+ministral-3:3b,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+ministral-3:3b,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+ministral-3:3b,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,26
+ministral-3:3b,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,42
+ministral-3:3b,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,17
+ministral-3:3b,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,37
+ministral-3:3b,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,17
+ministral-3:3b,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+ministral-3:3b,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+ministral-3:3b,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,27
+ministral-3:3b,8,heading,FR,lower,conditions générales de vente et modalités de règlement,10
+ministral-3:3b,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,10
+ministral-3:3b,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,13
+ministral-3:3b,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,24
+ministral-3:3b,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+ministral-3:3b,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,18
+ministral-3:3b,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+ministral-3:3b,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+ministral-3:3b,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+ministral-3:3b,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,19
+ministral-3:3b,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),18
+ministral-3:3b,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),19
+ministral-3:3b,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),20
+ministral-3:3b,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),27
+ministral-3:3b,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),19
+ministral-3:3b,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),27
+ministral-3:3b,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),15
+ministral-3:3b,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),15
+ministral-3:3b,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),17
+ministral-3:3b,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),23
+ministral-3:3b,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",23
+ministral-3:3b,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",22
+ministral-3:3b,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",27
+ministral-3:3b,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",39
+ministral-3:3b,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",23
+ministral-3:3b,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",31
+ministral-3:3b,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",22
+ministral-3:3b,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",22
+ministral-3:3b,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",25
+ministral-3:3b,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",31
+phi4-mini:latest,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,19
+phi4-mini:latest,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,19
+phi4-mini:latest,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,22
+phi4-mini:latest,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,34
+phi4-mini:latest,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,19
+phi4-mini:latest,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,26
+phi4-mini:latest,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+phi4-mini:latest,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+phi4-mini:latest,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,10
+phi4-mini:latest,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,16
+phi4-mini:latest,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,20
+phi4-mini:latest,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,20
+phi4-mini:latest,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,28
+phi4-mini:latest,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,39
+phi4-mini:latest,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,22
+phi4-mini:latest,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,35
+phi4-mini:latest,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,18
+phi4-mini:latest,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,18
+phi4-mini:latest,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,19
+phi4-mini:latest,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,21
+phi4-mini:latest,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",26
+phi4-mini:latest,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",26
+phi4-mini:latest,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",32
+phi4-mini:latest,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",43
+phi4-mini:latest,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",27
+phi4-mini:latest,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",42
+phi4-mini:latest,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",22
+phi4-mini:latest,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",22
+phi4-mini:latest,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",23
+phi4-mini:latest,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",37
+phi4-mini:latest,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+phi4-mini:latest,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,19
+phi4-mini:latest,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,23
+phi4-mini:latest,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,29
+phi4-mini:latest,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,18
+phi4-mini:latest,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,25
+phi4-mini:latest,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,13
+phi4-mini:latest,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,13
+phi4-mini:latest,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+phi4-mini:latest,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,18
+phi4-mini:latest,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+phi4-mini:latest,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",19
+phi4-mini:latest,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",21
+phi4-mini:latest,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",31
+phi4-mini:latest,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",18
+phi4-mini:latest,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",29
+phi4-mini:latest,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",18
+phi4-mini:latest,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+phi4-mini:latest,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",18
+phi4-mini:latest,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",23
+phi4-mini:latest,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+phi4-mini:latest,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+phi4-mini:latest,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,22
+phi4-mini:latest,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+phi4-mini:latest,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,19
+phi4-mini:latest,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,30
+phi4-mini:latest,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,14
+phi4-mini:latest,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,14
+phi4-mini:latest,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,15
+phi4-mini:latest,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,18
+phi4-mini:latest,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,17
+phi4-mini:latest,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,16
+phi4-mini:latest,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,25
+phi4-mini:latest,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,36
+phi4-mini:latest,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,18
+phi4-mini:latest,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,29
+phi4-mini:latest,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,15
+phi4-mini:latest,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,15
+phi4-mini:latest,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,15
+phi4-mini:latest,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,21
+phi4-mini:latest,8,heading,FR,lower,conditions générales de vente et modalités de règlement,8
+phi4-mini:latest,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,8
+phi4-mini:latest,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,12
+phi4-mini:latest,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,23
+phi4-mini:latest,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,10
+phi4-mini:latest,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,15
+phi4-mini:latest,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+phi4-mini:latest,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+phi4-mini:latest,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,9
+phi4-mini:latest,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,9
+phi4-mini:latest,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),18
+phi4-mini:latest,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),19
+phi4-mini:latest,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),21
+phi4-mini:latest,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),22
+phi4-mini:latest,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),19
+phi4-mini:latest,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),22
+phi4-mini:latest,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),14
+phi4-mini:latest,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),14
+phi4-mini:latest,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),14
+phi4-mini:latest,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),17
+phi4-mini:latest,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",22
+phi4-mini:latest,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",21
+phi4-mini:latest,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",26
+phi4-mini:latest,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",34
+phi4-mini:latest,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",23
+phi4-mini:latest,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",28
+phi4-mini:latest,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",21
+phi4-mini:latest,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",21
+phi4-mini:latest,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",22
+phi4-mini:latest,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",25
+tinyllama:latest,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,21
+tinyllama:latest,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,21
+tinyllama:latest,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,26
+tinyllama:latest,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,38
+tinyllama:latest,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,21
+tinyllama:latest,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,32
+tinyllama:latest,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,11
+tinyllama:latest,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,11
+tinyllama:latest,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,14
+tinyllama:latest,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,25
+tinyllama:latest,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,27
+tinyllama:latest,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,27
+tinyllama:latest,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,33
+tinyllama:latest,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,49
+tinyllama:latest,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,28
+tinyllama:latest,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,47
+tinyllama:latest,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,20
+tinyllama:latest,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,20
+tinyllama:latest,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,25
+tinyllama:latest,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,32
+tinyllama:latest,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",35
+tinyllama:latest,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",35
+tinyllama:latest,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",41
+tinyllama:latest,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",53
+tinyllama:latest,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",35
+tinyllama:latest,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",52
+tinyllama:latest,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",32
+tinyllama:latest,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",32
+tinyllama:latest,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",39
+tinyllama:latest,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",49
+tinyllama:latest,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,24
+tinyllama:latest,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,25
+tinyllama:latest,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,26
+tinyllama:latest,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,32
+tinyllama:latest,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,24
+tinyllama:latest,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,27
+tinyllama:latest,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,15
+tinyllama:latest,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,15
+tinyllama:latest,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,16
+tinyllama:latest,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,25
+tinyllama:latest,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",26
+tinyllama:latest,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",26
+tinyllama:latest,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",27
+tinyllama:latest,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",41
+tinyllama:latest,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",26
+tinyllama:latest,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",39
+tinyllama:latest,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",22
+tinyllama:latest,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",22
+tinyllama:latest,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",26
+tinyllama:latest,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",36
+tinyllama:latest,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,25
+tinyllama:latest,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,25
+tinyllama:latest,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,27
+tinyllama:latest,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,38
+tinyllama:latest,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,25
+tinyllama:latest,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,38
+tinyllama:latest,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,16
+tinyllama:latest,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,15
+tinyllama:latest,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,18
+tinyllama:latest,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,34
+tinyllama:latest,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,23
+tinyllama:latest,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,24
+tinyllama:latest,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,29
+tinyllama:latest,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,45
+tinyllama:latest,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,24
+tinyllama:latest,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,41
+tinyllama:latest,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,16
+tinyllama:latest,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,16
+tinyllama:latest,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,18
+tinyllama:latest,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,28
+tinyllama:latest,8,heading,FR,lower,conditions générales de vente et modalités de règlement,12
+tinyllama:latest,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,13
+tinyllama:latest,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,17
+tinyllama:latest,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,29
+tinyllama:latest,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,13
+tinyllama:latest,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,26
+tinyllama:latest,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+tinyllama:latest,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+tinyllama:latest,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,14
+tinyllama:latest,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,23
+tinyllama:latest,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),22
+tinyllama:latest,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),23
+tinyllama:latest,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),25
+tinyllama:latest,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),30
+tinyllama:latest,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),23
+tinyllama:latest,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),30
+tinyllama:latest,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),16
+tinyllama:latest,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),18
+tinyllama:latest,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),20
+tinyllama:latest,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),24
+tinyllama:latest,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",26
+tinyllama:latest,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",27
+tinyllama:latest,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",31
+tinyllama:latest,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",40
+tinyllama:latest,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",27
+tinyllama:latest,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",37
+tinyllama:latest,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",24
+tinyllama:latest,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",24
+tinyllama:latest,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",27
+tinyllama:latest,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",38
+mistral:7b,1,legal,FR,lower,le délégué à la protection des données a précisé l'échéance réglementaire.,23
+mistral:7b,1,legal,FR,normal,Le délégué à la protection des données a précisé l'échéance réglementaire.,23
+mistral:7b,1,legal,FR,title,Le Délégué À La Protection Des Données A Précisé L'Échéance Réglementaire.,25
+mistral:7b,1,legal,FR,UPPER,LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES A PRÉCISÉ L'ÉCHÉANCE RÉGLEMENTAIRE.,37
+mistral:7b,1,legal,FR,no accents,Le delegue a la protection des donnees a precise l'echeance reglementaire.,20
+mistral:7b,1,legal,FR,UPPER no accents,LE DELEGUE A LA PROTECTION DES DONNEES A PRECISE L'ECHEANCE REGLEMENTAIRE.,30
+mistral:7b,1,legal,EN,lower,the data protection officer specified the regulatory deadline.,9
+mistral:7b,1,legal,EN,normal,The data protection officer specified the regulatory deadline.,9
+mistral:7b,1,legal,EN,title,The Data Protection Officer Specified The Regulatory Deadline.,13
+mistral:7b,1,legal,EN,UPPER,THE DATA PROTECTION OFFICER SPECIFIED THE REGULATORY DEADLINE.,21
+mistral:7b,2,legal,FR,lower,la personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,29
+mistral:7b,2,legal,FR,normal,La personne concernée a le droit d'obtenir l'effacement de ses données dans les meilleurs délais.,29
+mistral:7b,2,legal,FR,title,La Personne Concernée A Le Droit D'Obtenir L'Effacement De Ses Données Dans Les Meilleurs Délais.,35
+mistral:7b,2,legal,FR,UPPER,LA PERSONNE CONCERNÉE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNÉES DANS LES MEILLEURS DÉLAIS.,48
+mistral:7b,2,legal,FR,no accents,La personne concernee a le droit d'obtenir l'effacement de ses donnees dans les meilleurs delais.,29
+mistral:7b,2,legal,FR,UPPER no accents,LA PERSONNE CONCERNEE A LE DROIT D'OBTENIR L'EFFACEMENT DE SES DONNEES DANS LES MEILLEURS DELAIS.,47
+mistral:7b,2,legal,EN,lower,the data subject has the right to obtain the erasure of their data without undue delay.,19
+mistral:7b,2,legal,EN,normal,The data subject has the right to obtain the erasure of their data without undue delay.,19
+mistral:7b,2,legal,EN,title,The Data Subject Has The Right To Obtain The Erasure Of Their Data Without Undue Delay.,21
+mistral:7b,2,legal,EN,UPPER,THE DATA SUBJECT HAS THE RIGHT TO OBTAIN THE ERASURE OF THEIR DATA WITHOUT UNDUE DELAY.,29
+mistral:7b,3,invoice,FR,lower,"facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",38
+mistral:7b,3,invoice,FR,normal,"Facture n° 2026-1187 : maintenance trimestrielle des équipements frigorifiques, échéance à trente jours.",39
+mistral:7b,3,invoice,FR,title,"Facture N° 2026-1187 : Maintenance Trimestrielle Des Équipements Frigorifiques, Échéance À Trente Jours.",43
+mistral:7b,3,invoice,FR,UPPER,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES ÉQUIPEMENTS FRIGORIFIQUES, ÉCHÉANCE À TRENTE JOURS.",53
+mistral:7b,3,invoice,FR,no accents,"Facture n° 2026-1187 : maintenance trimestrielle des equipements frigorifiques, echeance a trente jours.",38
+mistral:7b,3,invoice,FR,UPPER no accents,"FACTURE N° 2026-1187 : MAINTENANCE TRIMESTRIELLE DES EQUIPEMENTS FRIGORIFIQUES, ECHEANCE A TRENTE JOURS.",52
+mistral:7b,3,invoice,EN,lower,"invoice no. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",29
+mistral:7b,3,invoice,EN,normal,"Invoice No. 2026-1187: quarterly maintenance of refrigeration equipment, payment due within thirty days.",29
+mistral:7b,3,invoice,EN,title,"Invoice No. 2026-1187: Quarterly Maintenance Of Refrigeration Equipment, Payment Due Within Thirty Days.",33
+mistral:7b,3,invoice,EN,UPPER,"INVOICE NO. 2026-1187: QUARTERLY MAINTENANCE OF REFRIGERATION EQUIPMENT, PAYMENT DUE WITHIN THIRTY DAYS.",50
+mistral:7b,4,invoice,FR,lower,pénalités de retard exigibles dès le lendemain de la date d'échéance.,26
+mistral:7b,4,invoice,FR,normal,Pénalités de retard exigibles dès le lendemain de la date d'échéance.,25
+mistral:7b,4,invoice,FR,title,Pénalités De Retard Exigibles Dès Le Lendemain De La Date D'Échéance.,25
+mistral:7b,4,invoice,FR,UPPER,PÉNALITÉS DE RETARD EXIGIBLES DÈS LE LENDEMAIN DE LA DATE D'ÉCHÉANCE.,33
+mistral:7b,4,invoice,FR,no accents,Penalites de retard exigibles des le lendemain de la date d'echeance.,24
+mistral:7b,4,invoice,FR,UPPER no accents,PENALITES DE RETARD EXIGIBLES DES LE LENDEMAIN DE LA DATE D'ECHEANCE.,28
+mistral:7b,4,invoice,EN,lower,late payment penalties are due from the day after the due date.,14
+mistral:7b,4,invoice,EN,normal,Late payment penalties are due from the day after the due date.,14
+mistral:7b,4,invoice,EN,title,Late Payment Penalties Are Due From The Day After The Due Date.,14
+mistral:7b,4,invoice,EN,UPPER,LATE PAYMENT PENALTIES ARE DUE FROM THE DAY AFTER THE DUE DATE.,24
+mistral:7b,5,email,FR,lower,"bonjour claire, je te confirme que la mise en production est décalée à mardi prochain.",25
+mistral:7b,5,email,FR,normal,"Bonjour Claire, je te confirme que la mise en production est décalée à mardi prochain.",24
+mistral:7b,5,email,FR,title,"Bonjour Claire, Je Te Confirme Que La Mise En Production Est Décalée À Mardi Prochain.",25
+mistral:7b,5,email,FR,UPPER,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DÉCALÉE À MARDI PROCHAIN.",40
+mistral:7b,5,email,FR,no accents,"Bonjour Claire, je te confirme que la mise en production est decalee a mardi prochain.",24
+mistral:7b,5,email,FR,UPPER no accents,"BONJOUR CLAIRE, JE TE CONFIRME QUE LA MISE EN PRODUCTION EST DECALEE A MARDI PROCHAIN.",38
+mistral:7b,5,email,EN,lower,"hi claire, i can confirm that the production release has been pushed to next tuesday.",19
+mistral:7b,5,email,EN,normal,"Hi Claire, I can confirm that the production release has been pushed to next Tuesday.",17
+mistral:7b,5,email,EN,title,"Hi Claire, I Can Confirm That The Production Release Has Been Pushed To Next Tuesday.",20
+mistral:7b,5,email,EN,UPPER,"HI CLAIRE, I CAN CONFIRM THAT THE PRODUCTION RELEASE HAS BEEN PUSHED TO NEXT TUESDAY.",33
+mistral:7b,6,email,FR,lower,merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,24
+mistral:7b,6,email,FR,normal,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,24
+mistral:7b,6,email,FR,title,Merci De Valider Le Devis Avant Vendredi Afin Que Nous Puissions Planifier L'Intervention.,28
+mistral:7b,6,email,FR,UPPER,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,37
+mistral:7b,6,email,FR,no accents,Merci de valider le devis avant vendredi afin que nous puissions planifier l'intervention.,24
+mistral:7b,6,email,FR,UPPER no accents,MERCI DE VALIDER LE DEVIS AVANT VENDREDI AFIN QUE NOUS PUISSIONS PLANIFIER L'INTERVENTION.,37
+mistral:7b,6,email,EN,lower,please approve the quote before friday so that we can schedule the work.,16
+mistral:7b,6,email,EN,normal,Please approve the quote before Friday so that we can schedule the work.,15
+mistral:7b,6,email,EN,title,Please Approve The Quote Before Friday So That We Can Schedule The Work.,16
+mistral:7b,6,email,EN,UPPER,PLEASE APPROVE THE QUOTE BEFORE FRIDAY SO THAT WE CAN SCHEDULE THE WORK.,26
+mistral:7b,7,minutes,FR,lower,décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,25
+mistral:7b,7,minutes,FR,normal,Décision : renforcer l'équipe avec un développeur supplémentaire jusqu'à fin janvier.,26
+mistral:7b,7,minutes,FR,title,Décision : Renforcer L'Équipe Avec Un Développeur Supplémentaire Jusqu'À Fin Janvier.,31
+mistral:7b,7,minutes,FR,UPPER,DÉCISION : RENFORCER L'ÉQUIPE AVEC UN DÉVELOPPEUR SUPPLÉMENTAIRE JUSQU'À FIN JANVIER.,47
+mistral:7b,7,minutes,FR,no accents,Decision : renforcer l'equipe avec un developpeur supplementaire jusqu'a fin janvier.,23
+mistral:7b,7,minutes,FR,UPPER no accents,DECISION : RENFORCER L'EQUIPE AVEC UN DEVELOPPEUR SUPPLEMENTAIRE JUSQU'A FIN JANVIER.,43
+mistral:7b,7,minutes,EN,lower,decision: add one more developer to the team until the end of january.,16
+mistral:7b,7,minutes,EN,normal,Decision: add one more developer to the team until the end of January.,16
+mistral:7b,7,minutes,EN,title,Decision: Add One More Developer To The Team Until The End Of January.,17
+mistral:7b,7,minutes,EN,UPPER,DECISION: ADD ONE MORE DEVELOPER TO THE TEAM UNTIL THE END OF JANUARY.,28
+mistral:7b,8,heading,FR,lower,conditions générales de vente et modalités de règlement,14
+mistral:7b,8,heading,FR,normal,Conditions générales de vente et modalités de règlement,15
+mistral:7b,8,heading,FR,title,Conditions Générales De Vente Et Modalités De Règlement,18
+mistral:7b,8,heading,FR,UPPER,CONDITIONS GÉNÉRALES DE VENTE ET MODALITÉS DE RÈGLEMENT,23
+mistral:7b,8,heading,FR,no accents,Conditions generales de vente et modalites de reglement,13
+mistral:7b,8,heading,FR,UPPER no accents,CONDITIONS GENERALES DE VENTE ET MODALITES DE REGLEMENT,17
+mistral:7b,8,heading,EN,lower,general terms and conditions of sale and payment terms,9
+mistral:7b,8,heading,EN,normal,General terms and conditions of sale and payment terms,9
+mistral:7b,8,heading,EN,title,General Terms And Conditions Of Sale And Payment Terms,10
+mistral:7b,8,heading,EN,UPPER,GENERAL TERMS AND CONDITIONS OF SALE AND PAYMENT TERMS,18
+mistral:7b,9,heading,FR,lower,article 17 — droit à l'effacement (« droit à l'oubli »),21
+mistral:7b,9,heading,FR,normal,Article 17 — Droit à l'effacement (« droit à l'oubli »),22
+mistral:7b,9,heading,FR,title,Article 17 — Droit À L'Effacement (« Droit À L'Oubli »),24
+mistral:7b,9,heading,FR,UPPER,ARTICLE 17 — DROIT À L'EFFACEMENT (« DROIT À L'OUBLI »),29
+mistral:7b,9,heading,FR,no accents,Article 17 — Droit a l'effacement (« droit a l'oubli »),22
+mistral:7b,9,heading,FR,UPPER no accents,ARTICLE 17 — DROIT A L'EFFACEMENT (« DROIT A L'OUBLI »),29
+mistral:7b,9,heading,EN,lower,article 17 — right to erasure ('right to be forgotten'),15
+mistral:7b,9,heading,EN,normal,Article 17 — Right to erasure ('right to be forgotten'),15
+mistral:7b,9,heading,EN,title,Article 17 — Right To Erasure ('Right To Be Forgotten'),17
+mistral:7b,9,heading,EN,UPPER,ARTICLE 17 — RIGHT TO ERASURE ('RIGHT TO BE FORGOTTEN'),24
+mistral:7b,10,spoken,FR,lower,"alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",29
+mistral:7b,10,spoken,FR,normal,"Alors euh, honnêtement, on n'est pas prêts côté support, faut qu'on décale.",30
+mistral:7b,10,spoken,FR,title,"Alors Euh, Honnêtement, On N'Est Pas Prêts Côté Support, Faut Qu'On Décale.",32
+mistral:7b,10,spoken,FR,UPPER,"ALORS EUH, HONNÊTEMENT, ON N'EST PAS PRÊTS CÔTÉ SUPPORT, FAUT QU'ON DÉCALE.",40
+mistral:7b,10,spoken,FR,no accents,"Alors euh, honnetement, on n'est pas prets cote support, faut qu'on decale.",28
+mistral:7b,10,spoken,FR,UPPER no accents,"ALORS EUH, HONNETEMENT, ON N'EST PAS PRETS COTE SUPPORT, FAUT QU'ON DECALE.",37
+mistral:7b,10,spoken,EN,lower,"so, um, honestly, we're not ready on the support side, we need to push it back.",23
+mistral:7b,10,spoken,EN,normal,"So, um, honestly, we're not ready on the support side, we need to push it back.",23
+mistral:7b,10,spoken,EN,title,"So, Um, Honestly, We'Re Not Ready On The Support Side, We Need To Push It Back.",25
+mistral:7b,10,spoken,EN,UPPER,"SO, UM, HONESTLY, WE'RE NOT READY ON THE SUPPORT SIDE, WE NEED TO PUSH IT BACK.",34
